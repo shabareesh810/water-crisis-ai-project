@@ -1,0 +1,59 @@
+# ══════════════════════════════════════════════════════
+# Water Crisis AI – DVC Pipeline (dvc.yaml)
+# Data Version Control pipeline definition
+# ══════════════════════════════════════════════════════
+# Setup: dvc init && dvc repro
+# ══════════════════════════════════════════════════════
+
+stages:
+
+  # ── Stage 1: Generate Dataset ─────────────────────────
+  generate_data:
+    cmd: python dataset/generate_dataset.py
+    deps:
+      - dataset/generate_dataset.py
+    outs:
+      - dataset/main_water_data.csv
+      - dataset/rainfall_data.csv
+      - dataset/crop_data.csv
+      - dataset/irrigation_data.csv
+      - dataset/water_usage_data.csv
+    params:
+      - params.yaml:
+          - data.n_main
+          - data.n_rainfall
+          - data.random_seed
+
+  # ── Stage 2: Train Models ─────────────────────────────
+  train:
+    cmd: python train.py
+    deps:
+      - train.py
+      - dataset/main_water_data.csv
+    outs:
+      - ml_model/saved_models/rf_regressor.pkl
+      - ml_model/saved_models/rf_classifier.pkl
+      - ml_model/saved_models/preprocessor.pkl
+      - ml_model/saved_models/label_map.pkl
+      - ml_model/plots/
+    metrics:
+      - ml_model/model_metrics.json:
+          cache: false
+    params:
+      - params.yaml:
+          - train.test_size
+          - train.random_state
+          - train.n_estimators
+          - train.max_depth
+
+  # ── Stage 3: Evaluate ─────────────────────────────────
+  evaluate:
+    cmd: python -m pytest tests/test_all.py::TestPerformance -v
+    deps:
+      - tests/test_all.py
+      - ml_model/saved_models/rf_regressor.pkl
+      - ml_model/model_metrics.json
+    params:
+      - params.yaml:
+          - eval.min_r2
+          - eval.max_mae

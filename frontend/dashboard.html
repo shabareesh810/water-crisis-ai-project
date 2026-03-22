@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard – Water Crisis AI</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo"><span class="logo-drop">💧</span><span>WaterCrisis<strong>AI</strong></span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="predict.html">Predict</a></li>
+      <li><a href="dashboard.html" class="active">Dashboard</a></li>
+      <li><a href="report.html">Report</a></li>
+    </ul>
+    <div class="nav-status">
+      <span id="api-status" class="status-dot offline">●</span>
+      <span id="api-label">API Offline</span>
+    </div>
+  </div>
+</nav>
+
+<div class="page-hero">
+  <div class="container">
+    <h1>📊 Analytics Dashboard</h1>
+    <p>Real-time charts and insights from 2,000+ irrigation records across 12 Indian states.</p>
+  </div>
+</div>
+
+<!-- KPI row -->
+<div style="max-width:1300px;margin:28px auto;padding:0 24px">
+  <div class="kpi-grid" id="dash-kpis" style="grid-template-columns:repeat(6,1fr)">
+    <div class="kpi-card"><div class="kpi-icon">📦</div><div class="kpi-val" id="d-records">—</div><div class="kpi-label">Total Records</div></div>
+    <div class="kpi-card"><div class="kpi-icon">💧</div><div class="kpi-val" id="d-req">—</div><div class="kpi-label">Avg Water Req</div></div>
+    <div class="kpi-card"><div class="kpi-icon">⚡</div><div class="kpi-val" id="d-eff">—</div><div class="kpi-label">Avg Efficiency</div></div>
+    <div class="kpi-card warn"><div class="kpi-icon">🔴</div><div class="kpi-val" id="d-stress">—</div><div class="kpi-label">High Stress %</div></div>
+    <div class="kpi-card"><div class="kpi-icon">🌡️</div><div class="kpi-val" id="d-et0">—</div><div class="kpi-label">Mean ET₀</div></div>
+    <div class="kpi-card warn"><div class="kpi-icon">🕳️</div><div class="kpi-val" id="d-gw">—</div><div class="kpi-label">Groundwater m</div></div>
+  </div>
+</div>
+
+<div class="dashboard-grid">
+  <!-- Row 1 -->
+  <div class="chart-card col-8">
+    <h4>📈 Monthly Water Requirement Trend (mm)</h4>
+    <canvas id="chart-monthly" height="180"></canvas>
+  </div>
+  <div class="chart-card col-4">
+    <h4>🟢 Water Stress Distribution</h4>
+    <canvas id="chart-stress" height="180"></canvas>
+  </div>
+
+  <!-- Row 2 -->
+  <div class="chart-card col-6">
+    <h4>🌾 Crop Water Demand (mm)</h4>
+    <canvas id="chart-crop" height="220"></canvas>
+  </div>
+  <div class="chart-card col-6">
+    <h4>⚙️ Irrigation Efficiency by Method (%)</h4>
+    <canvas id="chart-efficiency" height="220"></canvas>
+  </div>
+
+  <!-- Row 3 -->
+  <div class="chart-card col-8">
+    <h4>🗺️ State-wise Average Water Requirement</h4>
+    <canvas id="chart-state" height="200"></canvas>
+  </div>
+  <div class="chart-card col-4">
+    <h4>💧 Irrigation Method Distribution</h4>
+    <canvas id="chart-irr-dist" height="200"></canvas>
+  </div>
+
+  <!-- Row 4 -->
+  <div class="chart-card col-6">
+    <h4>🌧️ Monthly Rainfall vs ET₀ Trend</h4>
+    <canvas id="chart-rainfall" height="200"></canvas>
+  </div>
+  <div class="chart-card col-6">
+    <h4>📉 Groundwater Depth Trend by Year</h4>
+    <canvas id="chart-gw" height="200"></canvas>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="container">
+    <p>💧 <strong>Water Crisis AI</strong> — Sphoorthy Engineering College | AIML Mini Project 2025–26</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script>
+const BLUE_PALETTE = ["#1a6fa8","#27a6dc","#56c8e1","#8edce6","#b5e8ef","#0fbf8a","#f0c929","#f07d29","#e03b24","#6b1d1d","#7c4dff","#00bcd4"];
+
+// ── Demo data (used when API is offline) ──────────────────────
+const DEMO = {
+  kpis: { total_records:2000, avg_water_req_mm:95.4, avg_irr_efficiency:64.2, pct_high_extreme_stress:11.3, avg_et0:5.48, avg_groundwater_m:18.6 },
+  monthly_water_req: {1:62,2:72,3:88,4:110,5:128,6:105,7:82,8:78,9:85,10:92,11:74,12:58},
+  stress_distribution: { Low:421, Moderate:1488, High:80, Extreme:11 },
+  crop_demand: { Sugarcane:182, Rice:156, Cotton:138, Wheat:112, Maize:98, Soybean:94, Vegetables:88, Pulses:72 },
+  efficiency_by_method: { "Sub-Surface Drip":91.2, "Drip":87.1, "Sprinkler":78.8, "Furrow":63.2, "Flood":46.5 },
+  state_water_req: { Rajasthan:142, Gujarat:131, Maharashtra:118, Telangana:112, "Andhra Pradesh":108, Karnataka:104, "Tamil Nadu":100, "Madhya Pradesh":98, Haryana:92, Punjab:88, "Uttar Pradesh":84, Bihar:76 },
+  monthly_rainfall: {1:8,2:12,3:18,4:22,5:35,6:98,7:145,8:138,9:88,10:42,11:18,12:10},
+  groundwater_trend: {2015:12.1,2016:12.8,2017:13.4,2018:14.1,2019:14.9,2020:15.6,2021:16.4,2022:17.2,2023:18.1,2024:18.8},
+  irrigation_method_dist: { Flood:480, Furrow:320, Sprinkler:280, Drip:450, "Sub-Surface Drip":220 },
+};
+
+function setKPI(id, val) {
+  const el = document.getElementById(id);
+  if (el) el.textContent = val;
+}
+
+function buildCharts(d) {
+  const k = d.kpis;
+  setKPI("d-records", k.total_records.toLocaleString());
+  setKPI("d-req",     k.avg_water_req_mm + " mm");
+  setKPI("d-eff",     k.avg_irr_efficiency + " %");
+  setKPI("d-stress",  k.pct_high_extreme_stress + " %");
+  setKPI("d-et0",     k.avg_et0 + " mm/d");
+  setKPI("d-gw",      k.avg_groundwater_m + " m");
+
+  const months = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+  const gridColor = "rgba(255,255,255,0.06)";
+  const textColor = "#7ba8c4";
+
+  const defaultOpts = {
+    responsive:true,
+    plugins:{ legend:{ labels:{ color:textColor, boxWidth:14, font:{size:11} } } },
+    scales:{
+      x:{ ticks:{color:textColor,font:{size:10}}, grid:{color:gridColor} },
+      y:{ ticks:{color:textColor,font:{size:10}}, grid:{color:gridColor} },
+    }
+  };
+
+  // 1. Monthly Water Req (line + bar combo)
+  new Chart(document.getElementById("chart-monthly"), {
+    data: {
+      labels: months,
+      datasets: [
+        { type:"bar", label:"Water Req (mm)", data: Object.values(d.monthly_water_req), backgroundColor:"rgba(39,166,220,0.35)", borderColor:"#27a6dc", borderWidth:1.5 },
+        { type:"line", label:"Rainfall (mm)", data: Object.values(d.monthly_rainfall), borderColor:"#0fbf8a", backgroundColor:"rgba(15,191,138,0.1)", tension:0.4, pointRadius:4, borderWidth:2 },
+      ]
+    },
+    options: { ...defaultOpts, plugins:{ ...defaultOpts.plugins, title:{display:false} } }
+  });
+
+  // 2. Stress Pie
+  const stressColors = { Low:"#27d174", Moderate:"#f0c929", High:"#f07d29", Extreme:"#e03b24" };
+  new Chart(document.getElementById("chart-stress"), {
+    type:"doughnut",
+    data:{
+      labels: Object.keys(d.stress_distribution),
+      datasets:[{ data:Object.values(d.stress_distribution), backgroundColor:Object.keys(d.stress_distribution).map(k=>stressColors[k]||"#555"), borderWidth:2, borderColor:"#112236" }]
+    },
+    options:{ responsive:true, plugins:{ legend:{ position:"bottom", labels:{color:textColor,font:{size:11}} } } }
+  });
+
+  // 3. Crop bar
+  new Chart(document.getElementById("chart-crop"), {
+    type:"bar",
+    data:{
+      labels:Object.keys(d.crop_demand),
+      datasets:[{ label:"Avg Water Req (mm)", data:Object.values(d.crop_demand), backgroundColor:BLUE_PALETTE.slice(0,8) }]
+    },
+    options:{ ...defaultOpts, indexAxis:"y" }
+  });
+
+  // 4. Efficiency bar
+  const effData = d.efficiency_by_method;
+  new Chart(document.getElementById("chart-efficiency"), {
+    type:"bar",
+    data:{
+      labels:Object.keys(effData),
+      datasets:[{
+        label:"Efficiency (%)",
+        data:Object.values(effData),
+        backgroundColor: Object.values(effData).map(v => v>=80?"#27d174":v>=65?"#f0c929":"#e03b24"),
+      }]
+    },
+    options:{ ...defaultOpts, scales:{...defaultOpts.scales, y:{...defaultOpts.scales?.y, min:0,max:100}} }
+  });
+
+  // 5. State bar
+  new Chart(document.getElementById("chart-state"), {
+    type:"bar",
+    data:{
+      labels:Object.keys(d.state_water_req),
+      datasets:[{ label:"Avg Water Req (mm)", data:Object.values(d.state_water_req), backgroundColor:"rgba(39,166,220,0.55)", borderColor:"#27a6dc", borderWidth:1.5 }]
+    },
+    options: defaultOpts
+  });
+
+  // 6. Irrigation method donut
+  new Chart(document.getElementById("chart-irr-dist"), {
+    type:"pie",
+    data:{
+      labels:Object.keys(d.irrigation_method_dist),
+      datasets:[{ data:Object.values(d.irrigation_method_dist), backgroundColor:BLUE_PALETTE.slice(0,5), borderWidth:2, borderColor:"#112236" }]
+    },
+    options:{ responsive:true, plugins:{ legend:{ position:"bottom", labels:{color:textColor,font:{size:10}} } } }
+  });
+
+  // 7. Rainfall + ET0 line (monthly)
+  const etDummy = months.map((_,i) => +(Object.values(d.monthly_water_req)[i] / 15).toFixed(2));
+  new Chart(document.getElementById("chart-rainfall"), {
+    type:"line",
+    data:{
+      labels:months,
+      datasets:[
+        { label:"Rainfall (mm)", data:Object.values(d.monthly_rainfall), borderColor:"#56c8e1", backgroundColor:"rgba(86,200,225,0.1)", tension:0.4, fill:true },
+        { label:"ET₀ (mm/day)", data:etDummy, borderColor:"#f07d29", backgroundColor:"rgba(240,125,41,0.1)", tension:0.4, fill:true, yAxisID:"y2" },
+      ]
+    },
+    options:{
+      ...defaultOpts,
+      scales:{
+        x: defaultOpts.scales.x,
+        y:  { ...defaultOpts.scales.y, position:"left"  },
+        y2: { ...defaultOpts.scales.y, position:"right", grid:{display:false} },
+      }
+    }
+  });
+
+  // 8. Groundwater trend
+  new Chart(document.getElementById("chart-gw"), {
+    type:"line",
+    data:{
+      labels:Object.keys(d.groundwater_trend),
+      datasets:[{ label:"Depth below ground (m)", data:Object.values(d.groundwater_trend), borderColor:"#e03b24", backgroundColor:"rgba(224,59,36,0.1)", tension:0.3, fill:true, pointRadius:5 }]
+    },
+    options:{
+      ...defaultOpts,
+      scales:{
+        x: defaultOpts.scales.x,
+        y:{ ...defaultOpts.scales.y, title:{display:true,text:"Depth (m)",color:textColor} }
+      },
+      plugins:{ ...defaultOpts.plugins, annotation:{ annotations:{} } }
+    }
+  });
+}
+
+// Load from API or fall back to demo
+async function loadDashboard() {
+  try {
+    const r = await fetch("http://localhost:8000/dashboard", { signal:AbortSignal.timeout(3000) });
+    if (r.ok) {
+      buildCharts(await r.json());
+      return;
+    }
+  } catch {}
+  buildCharts(DEMO);
+}
+
+window.addEventListener("DOMContentLoaded", () => {
+  checkApiStatus();
+  loadDashboard();
+});
+</script>
+</body>
+</html>

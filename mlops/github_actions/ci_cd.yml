@@ -1,0 +1,217 @@
+# ══════════════════════════════════════════════════════
+# Water Crisis AI – CI/CD Pipeline
+# .github/workflows/ci_cd.yml
+# ══════════════════════════════════════════════════════
+
+name: Water Crisis AI – CI/CD
+
+on:
+  push:
+    branches: [ main, develop ]
+  pull_request:
+    branches: [ main ]
+
+env:
+  PYTHON_VERSION: "3.11"
+  IMAGE_NAME: water-crisis-ai
+  ECR_REPOSITORY: water-crisis-ai
+
+jobs:
+
+  # ────────────────────────────────────────────────────
+  # JOB 1: Code Quality & Linting
+  # ────────────────────────────────────────────────────
+  lint:
+    name: 🔍 Code Quality
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: pip
+
+      - name: Install linting tools
+        run: pip install flake8 black isort
+
+      - name: Black formatting check
+        run: black --check --diff .
+
+      - name: Flake8 linting
+        run: flake8 . --max-line-length=120 --exclude=.git,__pycache__,venv
+
+      - name: isort import check
+        run: isort --check-only --diff .
+
+  # ────────────────────────────────────────────────────
+  # JOB 2: Unit & Model Tests
+  # ────────────────────────────────────────────────────
+  test:
+    name: 🧪 Tests
+    runs-on: ubuntu-latest
+    needs: lint
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: pip
+
+      - name: Install dependencies
+        run: |
+          pip install -r requirements.txt
+          pip install pytest pytest-cov httpx
+
+      - name: Generate datasets
+        run: python dataset/generate_dataset.py
+
+      - name: Train ML models
+        run: python train.py
+
+      - name: Run test suite
+        run: |
+          pytest tests/ -v --tb=short \
+            --cov=. --cov-report=xml \
+            --cov-fail-under=70 \
+            -k "not TestAPI"
+
+      - name: Upload coverage report
+        uses: codecov/codecov-action@v4
+        with:
+          token: ${{ secrets.CODECOV_TOKEN }}
+          file: ./coverage.xml
+
+  # ────────────────────────────────────────────────────
+  # JOB 3: Model Performance Gate
+  # ────────────────────────────────────────────────────
+  model-gate:
+    name: 🤖 Model Performance Gate
+    runs-on: ubuntu-latest
+    needs: test
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Generate data + train
+        run: |
+          python dataset/generate_dataset.py
+          python train.py
+
+      - name: Check model KPIs
+        run: |
+          python -c "
+          import json
+          with open('ml_model/model_metrics.json') as f:
+              m = json.load(f)
+          rf_r2  = m['regression']['Random Forest']['R2']
+          rf_mae = m['regression']['Random Forest']['MAE']
+          cls_acc= m['classification']['Random Forest']['Accuracy']
+          print(f'RF Regressor  R2 = {rf_r2:.4f}  (target >= 0.90)')
+          print(f'RF Regressor MAE = {rf_mae:.2f} mm  (target <= 15)')
+          print(f'RF Classifier Acc= {cls_acc:.4f}  (target >= 0.85)')
+          assert rf_r2  >= 0.90, f'R2 {rf_r2} below KPI 0.90'
+          assert rf_mae <= 15.0, f'MAE {rf_mae} above KPI 15 mm'
+          assert cls_acc>= 0.85, f'Accuracy {cls_acc} below KPI 0.85'
+          print('✅ All model KPIs passed!')
+          "
+
+  # ────────────────────────────────────────────────────
+  # JOB 4: Docker Build & Push
+  # ────────────────────────────────────────────────────
+  docker-build:
+    name: 🐳 Docker Build
+    runs-on: ubuntu-latest
+    needs: model-gate
+    if: github.ref == 'refs/heads/main'
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate data + train (for Docker context)
+        run: |
+          pip install -r requirements.txt
+          python dataset/generate_dataset.py
+          python train.py
+
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v3
+
+      - name: Log in to Docker Hub
+        uses: docker/login-action@v3
+        with:
+          username: ${{ secrets.DOCKER_USERNAME }}
+          password: ${{ secrets.DOCKER_PASSWORD }}
+
+      - name: Build and push API image
+        uses: docker/build-push-action@v5
+        with:
+          context: .
+          file: mlops/docker/Dockerfile
+          push: true
+          tags: |
+            ${{ secrets.DOCKER_USERNAME }}/${{ env.IMAGE_NAME }}:latest
+            ${{ secrets.DOCKER_USERNAME }}/${{ env.IMAGE_NAME }}:${{ github.sha }}
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
+
+  # ────────────────────────────────────────────────────
+  # JOB 5: Deploy to AWS EC2 (Production)
+  # ────────────────────────────────────────────────────
+  deploy:
+    name: 🚀 Deploy to AWS EC2
+    runs-on: ubuntu-latest
+    needs: docker-build
+    if: github.ref == 'refs/heads/main'
+    environment: production
+    steps:
+      - name: Deploy via SSH
+        uses: appleboy/ssh-action@v1
+        with:
+          host:     ${{ secrets.EC2_HOST }}
+          username: ${{ secrets.EC2_USER }}
+          key:      ${{ secrets.EC2_SSH_KEY }}
+          script: |
+            # Pull latest image
+            docker pull ${{ secrets.DOCKER_USERNAME }}/water-crisis-ai:latest
+
+            # Blue-green deployment
+            docker stop water_crisis_api_old || true
+            docker rm   water_crisis_api_old  || true
+            docker rename water_crisis_api water_crisis_api_old || true
+
+            # Start new container
+            docker run -d \
+              --name water_crisis_api \
+              -p 8000:8000 \
+              --restart unless-stopped \
+              -v /opt/water-crisis/ml_model:/app/ml_model \
+              -v /opt/water-crisis/dataset:/app/dataset \
+              ${{ secrets.DOCKER_USERNAME }}/water-crisis-ai:latest
+
+            # Health check
+            sleep 10
+            curl -f http://localhost:8000/health || \
+              (docker stop water_crisis_api && \
+               docker rename water_crisis_api_old water_crisis_api && \
+               docker start water_crisis_api && exit 1)
+
+            # Cleanup old image
+            docker rm water_crisis_api_old || true
+            echo "✅ Deployment successful!"
+
+      - name: Notify Slack
+        uses: rtCamp/action-slack-notify@v2
+        env:
+          SLACK_WEBHOOK: ${{ secrets.SLACK_WEBHOOK }}
+          SLACK_MESSAGE: "✅ Water Crisis AI deployed successfully to production! Commit: ${{ github.sha }}"

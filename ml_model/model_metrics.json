@@ -1,0 +1,43 @@
+{
+  "timestamp": "2026-03-20T04:39:51.721150",
+  "regression": {
+    "Linear Regression": {
+      "MAE": 19.674,
+      "RMSE": 25.08,
+      "R2": 0.531,
+      "CV_R2": 0.5358
+    },
+    "Decision Tree": {
+      "MAE": 7.547,
+      "RMSE": 11.502,
+      "R2": 0.9014,
+      "CV_R2": 0.8935
+    },
+    "Random Forest": {
+      "MAE": 6.007,
+      "RMSE": 8.865,
+      "R2": 0.9414,
+      "CV_R2": 0.9449
+    }
+  },
+  "classification": {
+    "Logistic Regression": {
+      "Accuracy": 0.8775,
+      "Precision": 0.7319,
+      "Recall": 0.9192,
+      "F1_Score": 0.7881
+    },
+    "Decision Tree": {
+      "Accuracy": 0.9075,
+      "Precision": 0.7874,
+      "Recall": 0.8662,
+      "F1_Score": 0.8204
+    },
+    "Random Forest": {
+      "Accuracy": 0.9175,
+      "Precision": 0.7556,
+      "Recall": 0.6562,
+      "F1_Score": 0.6779
+    }
+  }
+}

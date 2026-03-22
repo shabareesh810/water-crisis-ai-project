@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Water Crisis AI – Irrigation Analysis Platform</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ═══════════ NAVIGATION ═══════════ -->
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="#" class="nav-logo">
+      <span class="logo-drop">💧</span>
+      <span>WaterCrisis<strong>AI</strong></span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html"      class="active">Home</a></li>
+      <li><a href="predict.html">Predict</a></li>
+      <li><a href="dashboard.html">Dashboard</a></li>
+      <li><a href="report.html">Report</a></li>
+    </ul>
+    <div class="nav-status">
+      <span id="api-status" class="status-dot offline">●</span>
+      <span id="api-label">API Offline</span>
+    </div>
+  </div>
+</nav>
+
+<!-- ═══════════ HERO ═══════════ -->
+<section class="hero">
+  <div class="hero-bg">
+    <div class="wave wave1"></div>
+    <div class="wave wave2"></div>
+    <div class="wave wave3"></div>
+  </div>
+  <div class="hero-content">
+    <div class="hero-badge">B.Tech AIML Mini Project 2025–26 | Sphoorthy Engineering College</div>
+    <h1 class="hero-title">
+      Water Crisis &<br><span class="gradient-text">Irrigation Analysis</span><br>
+      <em>using Machine Learning</em>
+    </h1>
+    <p class="hero-sub">
+      An end-to-end AI system for predicting irrigation water requirements,
+      classifying water stress levels, and recommending optimal irrigation strategies
+      across 12 Indian states using Random Forest, Decision Tree & Logistic Regression.
+    </p>
+    <div class="hero-cta">
+      <a href="predict.html" class="btn-primary">🔬 Predict Now</a>
+      <a href="dashboard.html" class="btn-outline">📊 View Dashboard</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><span class="stat-n">2,000+</span><span>Training Records</span></div>
+      <div class="stat-div"></div>
+      <div class="stat"><span class="stat-n">94.1%</span><span>Model R² Score</span></div>
+      <div class="stat-div"></div>
+      <div class="stat"><span class="stat-n">6 ML</span><span>Models Trained</span></div>
+      <div class="stat-div"></div>
+      <div class="stat"><span class="stat-n">12</span><span>States Covered</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ KPI CARDS ═══════════ -->
+<section class="section kpis-section">
+  <div class="container">
+    <h2 class="section-title">📈 Live Project Metrics</h2>
+    <div class="kpi-grid" id="kpi-grid">
+      <div class="kpi-card">
+        <div class="kpi-icon">💧</div>
+        <div class="kpi-val" id="kpi-avg-req">— mm</div>
+        <div class="kpi-label">Avg Water Requirement</div>
+        <div class="kpi-sub">Per field per month</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-icon">⚡</div>
+        <div class="kpi-val" id="kpi-efficiency">— %</div>
+        <div class="kpi-label">Avg Irrigation Efficiency</div>
+        <div class="kpi-sub">Across all methods</div>
+      </div>
+      <div class="kpi-card warn">
+        <div class="kpi-icon">🔴</div>
+        <div class="kpi-val" id="kpi-stress">— %</div>
+        <div class="kpi-label">High/Extreme Stress</div>
+        <div class="kpi-sub">Fields at risk</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-icon">🌡️</div>
+        <div class="kpi-val" id="kpi-et0">— mm/d</div>
+        <div class="kpi-label">Mean ET₀</div>
+        <div class="kpi-sub">Evapotranspiration</div>
+      </div>
+      <div class="kpi-card warn">
+        <div class="kpi-icon">🕳️</div>
+        <div class="kpi-val" id="kpi-gw">— m</div>
+        <div class="kpi-label">Avg Groundwater Depth</div>
+        <div class="kpi-sub">Below ground level</div>
+      </div>
+      <div class="kpi-card good">
+        <div class="kpi-icon">🤖</div>
+        <div class="kpi-val">94.1%</div>
+        <div class="kpi-label">Best Model R²</div>
+        <div class="kpi-sub">Random Forest Regressor</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ PROBLEM OVERVIEW ═══════════ -->
+<section class="section dark-section">
+  <div class="container">
+    <h2 class="section-title light">🌍 The Crisis We're Solving</h2>
+    <div class="problem-grid">
+      <div class="problem-card">
+        <div class="problem-icon">🌊</div>
+        <h3>Water Scarcity</h3>
+        <p>2.2 billion people lack safe water access. Agriculture uses 70% of global freshwater withdrawals—yet up to 60% is wasted through inefficient irrigation.</p>
+      </div>
+      <div class="problem-card">
+        <div class="problem-icon">🌾</div>
+        <h3>Irrigation Inefficiency</h3>
+        <p>Traditional flood irrigation operates at only 35–40% efficiency. Switching to drip systems could save 30–50% water while improving crop yield by 15–25%.</p>
+      </div>
+      <div class="problem-card">
+        <div class="problem-icon">📉</div>
+        <h3>Groundwater Depletion</h3>
+        <p>India extracts 251 BCM of groundwater annually—the world's largest. Without data-driven management, 21 major cities face groundwater depletion by 2030.</p>
+      </div>
+      <div class="problem-card">
+        <div class="problem-icon">🤖</div>
+        <h3>Our ML Solution</h3>
+        <p>We predict irrigation water requirements with 94.1% accuracy (R²), classify water stress levels, and recommend optimal irrigation schedules using trained ML models.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ TECH STACK ═══════════ -->
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">🛠️ Technology Stack</h2>
+    <div class="tech-grid">
+      <div class="tech-layer">
+        <h4>🎨 Frontend</h4>
+        <div class="tech-tags">
+          <span class="tag">HTML5</span><span class="tag">CSS3</span>
+          <span class="tag">JavaScript ES6</span><span class="tag">Chart.js</span>
+          <span class="tag">Plotly.js</span>
+        </div>
+      </div>
+      <div class="tech-layer">
+        <h4>⚙️ Backend</h4>
+        <div class="tech-tags">
+          <span class="tag">FastAPI</span><span class="tag">Python 3.11</span>
+          <span class="tag">Uvicorn</span><span class="tag">Pydantic</span>
+        </div>
+      </div>
+      <div class="tech-layer">
+        <h4>🤖 ML Models</h4>
+        <div class="tech-tags">
+          <span class="tag">scikit-learn</span><span class="tag">Random Forest</span>
+          <span class="tag">Decision Tree</span><span class="tag">Logistic Reg</span>
+        </div>
+      </div>
+      <div class="tech-layer">
+        <h4>📊 Data</h4>
+        <div class="tech-tags">
+          <span class="tag">Pandas</span><span class="tag">NumPy</span>
+          <span class="tag">Matplotlib</span><span class="tag">Seaborn</span>
+        </div>
+      </div>
+      <div class="tech-layer">
+        <h4>🚀 MLOps</h4>
+        <div class="tech-tags">
+          <span class="tag">MLflow</span><span class="tag">Docker</span>
+          <span class="tag">GitHub Actions</span><span class="tag">DVC</span>
+        </div>
+      </div>
+      <div class="tech-layer">
+        <h4>☁️ Deploy</h4>
+        <div class="tech-tags">
+          <span class="tag">AWS EC2</span><span class="tag">Docker Hub</span>
+          <span class="tag">Streamlit Cloud</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ REVIEW TIMELINE ═══════════ -->
+<section class="section dark-section">
+  <div class="container">
+    <h2 class="section-title light">📅 Project Review Timeline</h2>
+    <div class="timeline">
+      <div class="tl-item done">
+        <div class="tl-dot">✓</div>
+        <div class="tl-content">
+          <h4>Zero Review <span>Dec 19, 2025</span></h4>
+          <p>Project overview, AI/ML problem framing, stakeholders, KPIs, scope definition.</p>
+        </div>
+      </div>
+      <div class="tl-item done">
+        <div class="tl-dot">✓</div>
+        <div class="tl-content">
+          <h4>First Review <span>Jan 06, 2026</span></h4>
+          <p>Data engineering, EDA, feature engineering, dataset pipeline complete.</p>
+        </div>
+      </div>
+      <div class="tl-item done">
+        <div class="tl-dot">✓</div>
+        <div class="tl-content">
+          <h4>Second Review <span>Feb 10, 2026</span></h4>
+          <p>Model development, system architecture, software design (UML), API ready.</p>
+        </div>
+      </div>
+      <div class="tl-item done">
+        <div class="tl-dot">✓</div>
+        <div class="tl-content">
+          <h4>Third Review <span>Mar 10, 2026</span></h4>
+          <p>Full implementation, MLOps pipeline, Docker, testing, deployment complete.</p>
+        </div>
+      </div>
+      <div class="tl-item current">
+        <div class="tl-dot pulse">★</div>
+        <div class="tl-content">
+          <h4>Project Expo <span>Mar 23, 2026</span></h4>
+          <p>Live demo, results presentation, Q&A with faculty and industry judges.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ FOOTER ═══════════ -->
+<footer class="footer">
+  <div class="container">
+    <p>
+      💧 <strong>Water Crisis AI</strong> — B.Tech AIML Mini Project |
+      Sphoorthy Engineering College (JNTUH) | AY 2025–26 |
+      S23AM606PC – Mini Project Work
+    </p>
+    <p style="margin-top:8px;font-size:0.85rem;opacity:0.6">
+      Built with Python · FastAPI · scikit-learn · Chart.js · Docker
+    </p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

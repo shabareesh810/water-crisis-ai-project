@@ -1,0 +1,82 @@
+# ══════════════════════════════════════════════════════
+# Water Crisis AI – Docker Compose
+# Spins up: API server + MLflow tracking + Streamlit
+# Usage: docker-compose up --build
+# ══════════════════════════════════════════════════════
+
+version: "3.9"
+
+services:
+
+  # ── FastAPI Backend ──────────────────────────────────
+  api:
+    build:
+      context: ../../        # project root
+      dockerfile: mlops/docker/Dockerfile
+    container_name: water_crisis_api
+    ports:
+      - "8000:8000"
+    volumes:
+      - ../../ml_model:/app/ml_model     # persist model artifacts
+      - ../../dataset:/app/dataset       # dataset access
+      - ../../reports:/app/reports       # reports output
+    environment:
+      - PYTHONUNBUFFERED=1
+      - PORT=8000
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 20s
+    restart: unless-stopped
+    networks:
+      - water_net
+
+  # ── MLflow Tracking Server ────────────────────────────
+  mlflow:
+    image: python:3.11-slim
+    container_name: water_crisis_mlflow
+    working_dir: /mlflow
+    command: >
+      bash -c "pip install mlflow -q &&
+               mlflow server
+               --host 0.0.0.0
+               --port 5000
+               --backend-store-uri sqlite:///mlflow.db
+               --default-artifact-root /mlflow/artifacts"
+    ports:
+      - "5000:5000"
+    volumes:
+      - mlflow_data:/mlflow
+    networks:
+      - water_net
+    restart: unless-stopped
+
+  # ── Streamlit Dashboard ───────────────────────────────
+  dashboard:
+    build:
+      context: ../../
+      dockerfile: mlops/docker/Dockerfile.streamlit
+    container_name: water_crisis_dashboard
+    ports:
+      - "8501:8501"
+    volumes:
+      - ../../dataset:/app/dataset
+      - ../../ml_model:/app/ml_model
+    environment:
+      - API_URL=http://api:8000
+    depends_on:
+      api:
+        condition: service_healthy
+    networks:
+      - water_net
+    restart: unless-stopped
+
+volumes:
+  mlflow_data:
+    driver: local
+
+networks:
+  water_net:
+    driver: bridge

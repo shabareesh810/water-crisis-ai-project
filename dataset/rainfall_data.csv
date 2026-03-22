@@ -1,0 +1,1201 @@
+record_id,state,district,year,month,actual_rainfall_mm,normal_rainfall_mm,departure_mm,departure_pct,rainy_days,drought_year
+1,Punjab,Jalandhar,2017,9,81.9,69.5,12.4,17.6,13,0
+2,Karnataka,Bengaluru,2024,8,75.4,71.7,3.7,5.0,12,0
+3,Rajasthan,Udaipur,2010,3,0.0,19.5,-19.5,-95.1,0,0
+4,Rajasthan,Jodhpur,2012,1,0.0,12.9,-12.9,-92.8,0,0
+5,Haryana,Karnal,2011,12,7.7,15.9,-8.2,-48.4,1,0
+6,Punjab,Patiala,2019,4,11.9,24.8,-12.9,-50.0,1,0
+7,Gujarat,Ahmedabad,2012,8,60.7,79.5,-18.8,-23.3,10,0
+8,Telangana,Karimnagar,2020,3,10.8,9.9,0.9,7.9,1,0
+9,Tamil Nadu,Tiruchirappalli,2017,4,17.3,20.8,-3.6,-16.3,2,0
+10,Madhya Pradesh,Gwalior,2021,3,10.4,22.4,-12.0,-51.2,1,0
+11,Andhra Pradesh,Kurnool,2012,11,0.0,7.2,-7.2,-87.8,0,0
+12,Andhra Pradesh,Vijayawada,2017,5,12.6,25.6,-13.0,-48.9,2,0
+13,Tamil Nadu,Madurai,2013,12,20.0,22.8,-2.8,-11.8,3,0
+14,Punjab,Patiala,2017,8,52.6,61.7,-9.1,-14.5,8,0
+15,Tamil Nadu,Coimbatore,2021,8,93.5,103.5,-10.0,-9.6,15,0
+16,Uttar Pradesh,Agra,2022,5,39.7,27.9,11.8,40.8,6,0
+17,Punjab,Jalandhar,2024,7,102.9,92.5,10.4,11.2,17,0
+18,Gujarat,Bhavnagar,2019,12,0.0,4.7,-4.7,-82.5,0,0
+19,Maharashtra,Aurangabad,2014,6,142.1,148.8,-6.8,-4.5,23,0
+20,Madhya Pradesh,Jabalpur,2024,8,77.7,79.5,-1.8,-2.2,12,0
+21,Telangana,Karimnagar,2020,6,167.4,176.7,-9.4,-5.3,27,0
+22,Andhra Pradesh,Guntur,2015,10,22.1,19.2,2.9,14.6,3,0
+23,Telangana,Hyderabad,2021,7,132.0,170.1,-38.1,-22.3,22,0
+24,Telangana,Hyderabad,2014,4,0.0,23.5,-23.5,-95.9,0,0
+25,Haryana,Faridabad,2022,12,27.4,11.7,15.7,123.4,4,0
+26,Uttar Pradesh,Agra,2010,5,0.0,15.6,-15.5,-93.8,0,0
+27,Tamil Nadu,Tiruchirappalli,2013,2,32.7,26.5,6.1,22.3,5,0
+28,Bihar,Darbhanga,2014,3,11.3,13.2,-1.9,-13.4,1,0
+29,Bihar,Darbhanga,2015,4,0.0,7.9,-7.9,-88.8,0,0
+30,Karnataka,Bengaluru,2015,12,1.1,3.5,-2.4,-54.0,0,0
+31,Uttar Pradesh,Kanpur,2012,6,125.0,114.6,10.5,9.1,20,0
+32,Andhra Pradesh,Guntur,2020,5,18.4,22.3,-3.8,-16.5,3,0
+33,Bihar,Muzaffarpur,2017,6,57.5,67.5,-10.0,-14.6,9,0
+34,Telangana,Warangal,2016,9,63.9,77.0,-13.2,-16.9,10,0
+35,Rajasthan,Bikaner,2013,11,11.9,4.2,7.7,146.5,1,0
+36,Rajasthan,Jaipur,2014,3,12.0,20.8,-8.8,-40.4,2,0
+37,Telangana,Warangal,2010,8,102.7,102.3,0.4,0.4,17,0
+38,Maharashtra,Solapur,2010,1,9.6,8.2,1.4,14.7,1,0
+39,Maharashtra,Nashik,2013,11,19.8,17.8,2.0,10.6,3,0
+40,Haryana,Karnal,2022,6,74.1,104.8,-30.8,-29.1,12,0
+41,Uttar Pradesh,Varanasi,2018,12,0.0,5.6,-5.6,-84.8,0,0
+42,Punjab,Amritsar,2010,7,89.5,95.2,-5.7,-5.9,14,0
+43,Haryana,Faridabad,2015,1,10.7,32.1,-21.4,-64.7,1,0
+44,Karnataka,Kalaburagi,2014,8,51.1,52.3,-1.1,-2.1,8,0
+45,Tamil Nadu,Coimbatore,2018,10,36.2,26.6,9.6,35.0,6,0
+46,Rajasthan,Bikaner,2021,12,36.8,16.1,20.7,121.2,6,0
+47,Karnataka,Kalaburagi,2013,9,82.7,81.1,1.6,1.9,13,0
+48,Bihar,Bhagalpur,2022,6,75.1,78.5,-3.5,-4.4,12,0
+49,Haryana,Karnal,2010,9,70.2,67.8,2.5,3.6,11,0
+50,Tamil Nadu,Madurai,2023,11,28.1,21.7,6.4,28.2,4,0
+51,Tamil Nadu,Coimbatore,2010,4,22.3,21.6,0.7,3.0,3,0
+52,Madhya Pradesh,Indore,2018,12,11.0,20.5,-9.4,-44.0,1,0
+53,Telangana,Hyderabad,2018,4,22.7,11.2,11.5,93.9,3,0
+54,Bihar,Patna,2012,4,15.2,20.0,-4.9,-23.1,2,0
+55,Uttar Pradesh,Agra,2012,7,103.1,119.5,-16.4,-13.6,17,0
+56,Bihar,Darbhanga,2012,8,91.9,73.4,18.5,24.8,15,0
+57,Punjab,Amritsar,2018,2,23.5,18.6,4.9,24.9,3,0
+58,Rajasthan,Bikaner,2020,5,33.5,23.1,10.4,43.0,5,0
+59,Maharashtra,Nagpur,2014,4,29.4,13.2,16.2,114.5,4,0
+60,Telangana,Nizamabad,2021,4,27.3,23.4,4.0,16.4,4,0
+61,Maharashtra,Nagpur,2024,4,29.0,26.4,2.6,9.4,4,0
+62,Punjab,Jalandhar,2019,10,6.2,18.8,-12.6,-63.7,1,0
+63,Haryana,Hisar,2014,9,69.8,46.3,23.6,49.8,11,0
+64,Tamil Nadu,Salem,2014,8,88.7,72.9,15.8,21.4,14,0
+65,Rajasthan,Ajmer,2017,1,39.7,26.0,13.7,50.6,6,0
+66,Uttar Pradesh,Agra,2020,8,50.2,63.3,-13.0,-20.3,8,0
+67,Bihar,Patna,2024,5,18.3,27.3,-9.0,-31.9,3,0
+68,Madhya Pradesh,Indore,2019,8,109.9,87.5,22.4,25.4,18,0
+69,Uttar Pradesh,Lucknow,2014,12,28.3,27.7,0.5,1.9,4,0
+70,Haryana,Gurugram,2018,2,0.1,6.4,-6.3,-85.2,0,0
+71,Tamil Nadu,Salem,2023,9,95.4,99.5,-4.2,-4.1,15,0
+72,Gujarat,Surat,2022,5,2.6,1.6,1.0,37.7,0,0
+73,Madhya Pradesh,Jabalpur,2014,3,15.8,26.0,-10.3,-38.0,2,0
+74,Maharashtra,Solapur,2023,7,118.2,114.9,3.3,2.8,19,0
+75,Andhra Pradesh,Guntur,2011,10,2.8,16.6,-13.8,-78.3,0,0
+76,Punjab,Patiala,2022,5,22.2,12.2,10.0,75.9,3,0
+77,Maharashtra,Pune,2020,11,42.6,16.0,26.5,155.7,7,0
+78,Rajasthan,Jaipur,2011,2,23.1,9.0,14.2,141.9,3,0
+79,Punjab,Patiala,2018,8,49.8,91.9,-42.0,-45.3,8,1
+80,Rajasthan,Jodhpur,2023,1,7.3,0.3,7.0,541.8,1,0
+81,Karnataka,Bengaluru,2024,6,76.1,77.5,-1.4,-1.8,12,0
+82,Punjab,Bathinda,2012,6,70.1,70.1,0.0,0.1,11,0
+83,Uttar Pradesh,Lucknow,2016,11,0.0,13.2,-13.2,-92.9,0,0
+84,Telangana,Khammam,2019,10,10.6,4.1,6.5,128.1,1,0
+85,Andhra Pradesh,Visakhapatnam,2011,9,169.5,147.5,22.1,14.9,28,0
+86,Uttar Pradesh,Agra,2019,11,17.7,7.3,10.4,125.6,2,0
+87,Telangana,Nizamabad,2019,6,89.6,86.9,2.7,3.1,14,0
+88,Telangana,Warangal,2015,7,110.8,97.6,13.2,13.4,18,0
+89,Uttar Pradesh,Allahabad,2020,5,37.0,19.2,17.8,88.3,6,0
+90,Haryana,Faridabad,2010,2,15.7,12.8,2.9,21.3,2,0
+91,Rajasthan,Bikaner,2018,12,4.6,4.1,0.5,9.5,0,0
+92,Andhra Pradesh,Guntur,2016,7,135.5,123.8,11.7,9.3,22,0
+93,Tamil Nadu,Chennai,2016,6,71.5,57.4,14.0,24.0,11,0
+94,Rajasthan,Ajmer,2017,6,96.9,70.0,26.9,37.8,16,0
+95,Maharashtra,Nagpur,2019,6,131.2,99.2,31.9,31.9,21,0
+96,Tamil Nadu,Tiruchirappalli,2018,2,0.0,5.5,-5.5,-84.5,0,0
+97,Karnataka,Belagavi,2015,8,62.4,91.9,-29.5,-31.8,10,0
+98,Gujarat,Vadodara,2024,10,11.3,3.8,7.5,154.2,1,0
+99,Uttar Pradesh,Varanasi,2017,5,1.9,4.7,-2.8,-49.2,0,0
+100,Telangana,Warangal,2012,5,18.8,29.7,-10.9,-35.5,3,0
+101,Gujarat,Rajkot,2017,11,7.0,3.6,3.4,74.4,1,0
+102,Madhya Pradesh,Ujjain,2019,5,23.2,17.8,5.5,29.2,3,0
+103,Tamil Nadu,Madurai,2018,6,86.4,51.8,34.5,65.3,14,0
+104,Maharashtra,Nashik,2022,4,4.9,10.9,-6.0,-50.6,0,0
+105,Andhra Pradesh,Kurnool,2014,1,4.5,2.9,1.6,41.0,0,0
+106,Haryana,Gurugram,2023,10,7.9,25.2,-17.3,-66.0,1,0
+107,Telangana,Warangal,2012,10,0.0,2.6,-2.6,-72.3,0,0
+108,Telangana,Nizamabad,2019,12,10.1,30.6,-20.4,-64.8,1,0
+109,Uttar Pradesh,Agra,2018,10,53.6,21.8,31.9,140.0,8,0
+110,Bihar,Darbhanga,2016,6,74.9,83.1,-8.2,-9.7,12,0
+111,Haryana,Karnal,2023,5,0.0,16.5,-16.5,-94.3,0,0
+112,Bihar,Muzaffarpur,2023,9,128.2,90.8,37.4,40.7,21,0
+113,Andhra Pradesh,Visakhapatnam,2011,1,17.8,5.9,11.9,171.9,2,0
+114,Telangana,Warangal,2011,2,43.9,24.3,19.5,77.2,7,0
+115,Madhya Pradesh,Indore,2014,1,1.8,26.2,-24.3,-89.6,0,0
+116,Gujarat,Ahmedabad,2018,1,10.5,9.2,1.3,12.7,1,0
+117,Rajasthan,Ajmer,2020,9,94.4,105.0,-10.6,-10.0,15,0
+118,Bihar,Patna,2013,11,0.0,5.6,-5.6,-84.8,0,0
+119,Punjab,Bathinda,2019,3,0.0,3.2,-3.2,-76.3,0,0
+120,Andhra Pradesh,Visakhapatnam,2021,6,121.6,111.7,9.9,8.8,20,0
+121,Punjab,Amritsar,2018,2,0.0,0.8,-0.8,-43.5,0,0
+122,Gujarat,Vadodara,2015,1,17.4,12.8,4.6,33.2,2,0
+123,Bihar,Gaya,2010,7,117.1,121.3,-4.2,-3.4,19,0
+124,Andhra Pradesh,Nellore,2014,4,14.0,12.9,1.1,8.2,2,0
+125,Gujarat,Vadodara,2010,7,83.5,100.6,-17.1,-16.8,13,0
+126,Gujarat,Bhavnagar,2019,6,104.0,109.1,-5.2,-4.7,17,0
+127,Rajasthan,Ajmer,2010,6,48.9,61.0,-12.1,-19.6,8,0
+128,Andhra Pradesh,Vijayawada,2016,12,11.9,13.2,-1.3,-9.2,1,0
+129,Andhra Pradesh,Vijayawada,2015,9,111.4,106.1,5.3,5.0,18,0
+130,Rajasthan,Bikaner,2010,9,44.4,67.6,-23.2,-33.8,7,0
+131,Bihar,Bhagalpur,2015,4,22.9,18.5,4.5,23.0,3,0
+132,Telangana,Nizamabad,2016,2,4.9,8.2,-3.2,-35.3,0,0
+133,Punjab,Amritsar,2014,6,98.3,89.6,8.7,9.6,16,0
+134,Maharashtra,Nagpur,2010,10,43.6,21.2,22.5,101.4,7,0
+135,Punjab,Ludhiana,2011,10,3.2,27.2,-23.9,-84.9,0,0
+136,Bihar,Gaya,2019,2,17.4,10.7,6.7,57.2,2,0
+137,Bihar,Patna,2016,1,19.3,14.2,5.1,33.2,3,0
+138,Haryana,Gurugram,2014,12,10.3,32.2,-21.9,-65.9,1,0
+139,Gujarat,Bhavnagar,2014,4,0.0,8.1,-8.1,-89.1,0,0
+140,Telangana,Hyderabad,2022,3,35.4,29.8,5.6,18.3,5,0
+141,Tamil Nadu,Coimbatore,2017,6,77.9,66.7,11.2,16.6,12,0
+142,Maharashtra,Nagpur,2021,10,0.2,11.5,-11.3,-90.3,0,0
+143,Karnataka,Kalaburagi,2012,12,21.7,19.7,2.0,9.7,3,0
+144,Andhra Pradesh,Guntur,2024,8,92.2,89.8,2.4,2.6,15,0
+145,Tamil Nadu,Chennai,2011,4,29.8,15.6,14.2,85.3,4,0
+146,Madhya Pradesh,Gwalior,2011,1,12.7,5.7,7.1,106.1,2,0
+147,Gujarat,Bhavnagar,2016,9,103.4,101.7,1.8,1.7,17,0
+148,Karnataka,Mysuru,2010,7,124.1,106.1,17.9,16.8,20,0
+149,Madhya Pradesh,Jabalpur,2023,12,17.2,10.9,6.4,53.5,2,0
+150,Telangana,Hyderabad,2015,6,130.8,119.2,11.6,9.6,21,0
+151,Punjab,Jalandhar,2021,3,15.3,17.6,-2.3,-12.5,2,0
+152,Madhya Pradesh,Jabalpur,2012,11,10.5,27.0,-16.5,-58.9,1,0
+153,Haryana,Gurugram,2018,1,19.1,3.1,15.9,385.7,3,0
+154,Karnataka,Kalaburagi,2021,9,82.8,76.8,5.9,7.6,13,0
+155,Andhra Pradesh,Kurnool,2024,5,9.3,11.7,-2.4,-19.0,1,0
+156,Uttar Pradesh,Lucknow,2020,4,30.9,14.4,16.6,107.7,5,0
+157,Uttar Pradesh,Lucknow,2023,9,77.3,71.5,5.8,8.0,12,0
+158,Bihar,Bhagalpur,2023,10,12.9,22.6,-9.7,-41.3,2,0
+159,Punjab,Amritsar,2011,11,9.5,20.4,-10.9,-51.1,1,0
+160,Punjab,Ludhiana,2012,8,140.2,108.5,31.7,28.9,23,0
+161,Punjab,Bathinda,2010,5,30.5,29.7,0.8,2.7,5,0
+162,Telangana,Karimnagar,2018,1,10.1,0.5,9.6,640.8,1,0
+163,Punjab,Bathinda,2018,10,8.3,6.5,1.8,24.1,1,0
+164,Telangana,Warangal,2018,5,27.2,25.7,1.5,5.5,4,0
+165,Uttar Pradesh,Allahabad,2022,3,0.0,5.0,-5.0,-83.2,0,0
+166,Andhra Pradesh,Guntur,2014,2,0.0,10.5,-10.5,-91.3,0,0
+167,Telangana,Khammam,2013,9,139.9,134.8,5.2,3.8,23,0
+168,Maharashtra,Nashik,2017,2,34.4,13.3,21.1,147.6,5,0
+169,Telangana,Khammam,2018,10,0.0,19.6,-19.6,-95.1,0,0
+170,Karnataka,Kalaburagi,2021,2,46.6,17.7,28.9,154.6,7,0
+171,Bihar,Gaya,2022,9,57.3,54.9,2.4,4.3,9,0
+172,Madhya Pradesh,Indore,2017,7,78.7,106.7,-28.0,-26.0,13,0
+173,Rajasthan,Udaipur,2013,8,85.3,76.0,9.2,12.0,14,0
+174,Madhya Pradesh,Ujjain,2011,5,0.0,13.3,-13.3,-93.0,0,0
+175,Punjab,Jalandhar,2021,10,24.2,23.8,0.4,1.7,4,0
+176,Rajasthan,Jaipur,2023,11,0.0,2.9,-2.9,-74.3,0,0
+177,Tamil Nadu,Coimbatore,2010,10,17.0,29.2,-12.2,-40.5,2,0
+178,Rajasthan,Udaipur,2023,8,68.6,57.3,11.3,19.5,11,0
+179,Uttar Pradesh,Varanasi,2011,11,2.3,17.9,-15.6,-82.4,0,0
+180,Andhra Pradesh,Nellore,2024,11,28.1,31.4,-3.3,-10.2,4,0
+181,Telangana,Karimnagar,2021,12,8.0,22.5,-14.5,-61.8,1,0
+182,Punjab,Jalandhar,2013,2,14.8,18.9,-4.1,-20.8,2,0
+183,Telangana,Hyderabad,2017,8,180.7,163.7,17.0,10.3,28,0
+184,Andhra Pradesh,Guntur,2015,7,120.3,108.7,11.6,10.6,20,0
+185,Telangana,Khammam,2010,1,0.0,3.4,-3.4,-77.0,0,0
+186,Maharashtra,Nashik,2012,11,9.6,13.6,-3.9,-27.0,1,0
+187,Bihar,Gaya,2023,6,111.2,105.2,6.0,5.6,18,0
+188,Uttar Pradesh,Kanpur,2016,11,12.8,1.8,11.0,392.6,2,0
+189,Rajasthan,Ajmer,2021,5,9.2,15.1,-5.9,-36.8,1,0
+190,Haryana,Hisar,2011,7,102.4,80.1,22.3,27.5,17,0
+191,Rajasthan,Bikaner,2012,2,38.1,24.2,13.9,55.1,6,0
+192,Gujarat,Bhavnagar,2024,2,0.0,11.9,-11.9,-92.3,0,0
+193,Haryana,Gurugram,2012,6,54.9,49.9,5.0,9.9,9,0
+194,Uttar Pradesh,Lucknow,2023,4,61.1,26.9,34.2,122.5,10,0
+195,Tamil Nadu,Chennai,2018,6,47.9,42.0,5.9,13.7,7,0
+196,Telangana,Khammam,2010,9,77.5,112.3,-34.8,-30.7,12,0
+197,Punjab,Jalandhar,2011,2,35.1,10.3,24.8,218.5,5,0
+198,Bihar,Gaya,2014,9,46.3,54.4,-8.1,-14.7,7,0
+199,Andhra Pradesh,Nellore,2012,1,19.1,16.4,2.6,15.1,3,0
+200,Bihar,Muzaffarpur,2012,3,25.0,20.0,5.0,23.6,4,0
+201,Rajasthan,Bikaner,2022,11,35.7,17.6,18.2,97.7,5,0
+202,Punjab,Patiala,2020,12,12.9,10.0,2.8,25.6,2,0
+203,Tamil Nadu,Tiruchirappalli,2016,6,90.0,83.6,6.3,7.5,14,0
+204,Gujarat,Vadodara,2011,9,54.0,48.6,5.3,10.8,8,0
+205,Madhya Pradesh,Bhopal,2017,4,0.0,7.1,-7.1,-87.6,0,0
+206,Karnataka,Hubli,2024,2,35.7,18.2,17.5,90.9,5,0
+207,Tamil Nadu,Madurai,2020,3,8.7,23.3,-14.6,-60.1,1,0
+208,Maharashtra,Nashik,2020,3,4.2,12.9,-8.7,-62.4,0,0
+209,Madhya Pradesh,Gwalior,2024,3,58.9,15.1,43.8,272.2,9,0
+210,Telangana,Karimnagar,2015,3,0.0,11.1,-11.1,-91.7,0,0
+211,Rajasthan,Bikaner,2024,10,42.7,16.9,25.8,144.1,7,0
+212,Tamil Nadu,Coimbatore,2017,7,52.2,59.1,-6.8,-11.4,8,0
+213,Maharashtra,Solapur,2015,4,0.0,4.5,-4.5,-82.0,0,0
+214,Madhya Pradesh,Ujjain,2017,11,2.1,6.5,-4.4,-58.9,0,0
+215,Maharashtra,Solapur,2021,7,80.3,86.7,-6.4,-7.3,13,0
+216,Tamil Nadu,Chennai,2018,10,13.3,16.7,-3.4,-19.0,2,0
+217,Uttar Pradesh,Kanpur,2021,4,30.0,6.4,23.6,319.9,4,0
+218,Telangana,Karimnagar,2019,9,69.9,89.5,-19.6,-21.7,11,0
+219,Andhra Pradesh,Guntur,2017,11,28.6,23.8,4.8,19.4,4,0
+220,Telangana,Khammam,2011,9,154.5,158.5,-3.9,-2.5,25,0
+221,Andhra Pradesh,Visakhapatnam,2013,10,28.2,26.9,1.3,4.8,4,0
+222,Tamil Nadu,Tiruchirappalli,2016,8,22.5,50.9,-28.4,-54.8,3,0
+223,Bihar,Patna,2016,3,0.0,3.2,-3.2,-76.1,0,0
+224,Karnataka,Mysuru,2017,9,66.4,66.7,-0.3,-0.5,11,0
+225,Andhra Pradesh,Kurnool,2012,6,110.2,69.1,41.1,58.7,18,0
+226,Tamil Nadu,Madurai,2019,12,0.0,19.3,-19.3,-95.1,0,0
+227,Bihar,Gaya,2017,4,0.0,5.2,-5.2,-83.8,0,0
+228,Telangana,Hyderabad,2019,3,0.0,8.2,-8.2,-89.1,0,0
+229,Andhra Pradesh,Vijayawada,2018,7,141.5,128.9,12.6,9.7,23,0
+230,Rajasthan,Ajmer,2018,1,11.4,24.3,-13.0,-51.1,1,0
+231,Uttar Pradesh,Kanpur,2022,11,9.1,28.2,-19.1,-65.3,1,0
+232,Bihar,Muzaffarpur,2011,12,8.5,10.2,-1.7,-15.3,1,0
+233,Andhra Pradesh,Vijayawada,2023,6,116.6,108.5,8.2,7.4,19,0
+234,Bihar,Bhagalpur,2013,4,13.7,18.0,-4.3,-22.5,2,0
+235,Tamil Nadu,Madurai,2020,3,16.2,26.8,-10.6,-38.1,2,0
+236,Andhra Pradesh,Visakhapatnam,2015,5,17.4,31.5,-14.2,-43.6,2,0
+237,Gujarat,Surat,2021,7,88.4,105.0,-16.6,-15.6,14,0
+238,Tamil Nadu,Chennai,2017,8,134.0,126.7,7.3,5.7,22,0
+239,Andhra Pradesh,Guntur,2014,4,23.4,8.0,15.4,170.1,3,0
+240,Punjab,Ludhiana,2018,12,20.2,5.6,14.5,218.7,3,0
+241,Maharashtra,Solapur,2011,3,24.6,23.9,0.6,2.5,4,0
+242,Telangana,Warangal,2016,9,67.3,81.8,-14.5,-17.5,11,0
+243,Uttar Pradesh,Agra,2021,9,77.7,95.7,-18.0,-18.6,12,0
+244,Punjab,Patiala,2024,4,39.0,22.0,17.0,73.8,6,0
+245,Haryana,Ambala,2022,11,34.0,25.1,8.9,34.2,5,0
+246,Tamil Nadu,Chennai,2015,6,85.3,97.8,-12.5,-12.7,14,0
+247,Andhra Pradesh,Vijayawada,2018,7,162.7,149.1,13.5,9.0,27,0
+248,Madhya Pradesh,Indore,2010,1,22.0,16.6,5.4,30.8,3,0
+249,Karnataka,Hubli,2018,9,60.8,46.5,14.4,30.3,10,0
+250,Haryana,Gurugram,2017,6,79.2,64.8,14.5,22.0,13,0
+251,Uttar Pradesh,Allahabad,2018,10,29.4,27.9,1.5,5.2,4,0
+252,Madhya Pradesh,Indore,2022,12,0.0,13.5,-13.5,-93.1,0,0
+253,Haryana,Karnal,2024,7,67.2,85.8,-18.5,-21.3,11,0
+254,Andhra Pradesh,Vijayawada,2010,4,39.6,27.7,11.9,41.5,6,0
+255,Tamil Nadu,Coimbatore,2019,11,8.0,28.2,-20.3,-69.3,1,0
+256,Rajasthan,Jodhpur,2013,2,6.1,2.6,3.5,95.0,1,0
+257,Haryana,Karnal,2015,9,89.0,82.4,6.6,7.9,14,0
+258,Tamil Nadu,Coimbatore,2018,12,0.0,16.1,-16.1,-94.1,0,0
+259,Telangana,Warangal,2013,11,61.7,31.4,30.3,93.3,10,0
+260,Madhya Pradesh,Jabalpur,2012,4,2.3,11.8,-9.5,-74.1,0,0
+261,Karnataka,Hubli,2016,10,17.7,26.3,-8.5,-31.3,2,0
+262,Haryana,Hisar,2021,11,22.5,16.3,6.2,36.1,3,0
+263,Punjab,Ludhiana,2024,9,50.2,57.0,-6.9,-11.8,8,0
+264,Maharashtra,Pune,2015,7,166.0,163.0,2.9,1.8,27,0
+265,Uttar Pradesh,Kanpur,2016,8,57.0,60.4,-3.4,-5.5,9,0
+266,Madhya Pradesh,Indore,2018,6,69.2,47.6,21.6,44.4,11,0
+267,Gujarat,Surat,2015,9,61.9,58.5,3.4,5.6,10,0
+268,Maharashtra,Aurangabad,2022,12,0.8,4.6,-3.7,-66.9,0,0
+269,Rajasthan,Udaipur,2016,7,83.2,63.5,19.7,30.6,13,0
+270,Telangana,Warangal,2013,6,92.4,84.6,7.8,9.1,15,0
+271,Madhya Pradesh,Bhopal,2021,6,82.3,61.7,20.5,32.8,13,0
+272,Gujarat,Ahmedabad,2024,3,32.5,20.5,11.9,55.5,5,0
+273,Madhya Pradesh,Jabalpur,2011,12,22.8,15.5,7.3,44.1,3,0
+274,Punjab,Patiala,2018,3,10.9,16.7,-5.9,-33.2,1,0
+275,Andhra Pradesh,Kurnool,2020,5,0.0,3.9,-3.9,-79.6,0,0
+276,Andhra Pradesh,Visakhapatnam,2018,4,50.5,14.8,35.8,226.5,8,0
+277,Tamil Nadu,Coimbatore,2018,11,33.4,23.0,10.4,43.4,5,0
+278,Telangana,Warangal,2010,12,12.3,12.4,-0.0,-0.1,2,0
+279,Telangana,Hyderabad,2022,11,26.0,19.0,7.1,35.4,4,0
+280,Bihar,Bhagalpur,2020,5,1.3,12.1,-10.7,-82.2,0,0
+281,Karnataka,Bengaluru,2014,4,37.2,25.1,12.1,46.5,6,0
+282,Rajasthan,Jaipur,2018,3,0.0,4.7,-4.7,-82.4,0,0
+283,Andhra Pradesh,Nellore,2015,3,3.6,1.9,1.8,60.7,0,0
+284,Andhra Pradesh,Nellore,2014,8,129.5,99.1,30.4,30.4,21,0
+285,Gujarat,Bhavnagar,2024,1,0.0,6.1,-6.1,-85.8,0,0
+286,Maharashtra,Solapur,2013,11,0.0,13.2,-13.2,-93.0,0,0
+287,Uttar Pradesh,Varanasi,2021,2,5.2,12.3,-7.1,-53.3,0,0
+288,Bihar,Patna,2022,1,25.7,5.4,20.3,315.0,4,0
+289,Madhya Pradesh,Gwalior,2024,5,11.2,13.4,-2.3,-15.7,1,0
+290,Tamil Nadu,Madurai,2014,9,55.2,52.5,2.7,5.1,9,0
+291,Tamil Nadu,Chennai,2012,10,32.8,25.9,6.8,25.4,5,0
+292,Gujarat,Bhavnagar,2019,6,77.2,62.9,14.3,22.3,12,0
+293,Bihar,Darbhanga,2019,3,0.0,8.8,-8.8,-89.8,0,0
+294,Andhra Pradesh,Nellore,2023,3,0.0,5.1,-5.1,-83.5,0,0
+295,Haryana,Karnal,2016,1,47.7,23.0,24.7,103.2,7,0
+296,Madhya Pradesh,Gwalior,2018,1,3.3,14.4,-11.1,-72.0,0,0
+297,Haryana,Ambala,2013,12,23.2,4.2,19.0,368.2,3,0
+298,Andhra Pradesh,Guntur,2016,12,32.5,24.6,7.8,30.6,5,0
+299,Bihar,Muzaffarpur,2014,6,33.5,45.4,-11.9,-25.7,5,0
+300,Telangana,Nizamabad,2014,4,0.0,5.7,-5.7,-85.0,0,0
+301,Maharashtra,Pune,2020,9,97.2,82.7,14.6,17.4,16,0
+302,Maharashtra,Solapur,2022,2,27.7,14.6,13.1,84.3,4,0
+303,Gujarat,Vadodara,2019,5,29.9,12.0,17.9,138.1,4,0
+304,Punjab,Patiala,2013,8,92.1,93.1,-1.0,-1.1,15,0
+305,Karnataka,Kalaburagi,2015,9,100.9,72.0,28.9,39.7,16,0
+306,Tamil Nadu,Tiruchirappalli,2023,3,20.3,19.3,1.0,4.8,3,0
+307,Madhya Pradesh,Gwalior,2013,9,69.1,55.4,13.8,24.4,11,0
+308,Tamil Nadu,Madurai,2011,9,85.1,83.6,1.6,1.9,14,0
+309,Madhya Pradesh,Bhopal,2016,4,16.1,4.9,11.2,188.9,2,0
+310,Karnataka,Bengaluru,2019,2,17.1,22.0,-4.9,-21.3,2,0
+311,Bihar,Patna,2019,4,35.5,7.9,27.6,311.7,5,0
+312,Karnataka,Bengaluru,2021,8,120.9,105.3,15.6,14.7,20,0
+313,Bihar,Darbhanga,2013,2,0.0,30.4,-30.4,-96.8,0,0
+314,Haryana,Gurugram,2022,2,7.0,14.3,-7.3,-47.5,1,0
+315,Karnataka,Mysuru,2010,7,30.7,55.0,-24.2,-43.3,5,0
+316,Haryana,Karnal,2016,9,114.2,75.5,38.7,50.6,19,0
+317,Haryana,Karnal,2022,4,0.0,1.8,-1.8,-64.2,0,0
+318,Gujarat,Bhavnagar,2013,10,35.0,6.1,28.9,404.7,5,0
+319,Uttar Pradesh,Lucknow,2019,2,0.0,14.8,-14.8,-93.7,0,0
+320,Punjab,Amritsar,2024,9,91.5,76.9,14.7,18.8,15,0
+321,Maharashtra,Nagpur,2012,8,122.1,131.8,-9.8,-7.3,20,0
+322,Bihar,Muzaffarpur,2020,3,0.0,0.7,-0.7,-41.9,0,0
+323,Bihar,Darbhanga,2018,8,75.1,74.5,0.5,0.7,12,0
+324,Bihar,Patna,2011,8,112.5,118.1,-5.6,-4.7,18,0
+325,Bihar,Gaya,2015,2,20.0,7.0,13.1,163.6,3,0
+326,Bihar,Bhagalpur,2014,5,0.7,4.1,-3.5,-67.2,0,0
+327,Madhya Pradesh,Jabalpur,2013,6,34.7,43.8,-9.1,-20.3,5,0
+328,Karnataka,Mysuru,2023,7,46.8,51.8,-5.0,-9.4,7,0
+329,Andhra Pradesh,Visakhapatnam,2024,1,53.1,22.3,30.8,131.8,8,0
+330,Karnataka,Hubli,2012,4,0.0,10.9,-10.9,-91.6,0,0
+331,Karnataka,Bengaluru,2019,10,13.6,16.9,-3.3,-18.7,2,0
+332,Karnataka,Mysuru,2016,8,64.6,72.1,-7.6,-10.4,10,0
+333,Uttar Pradesh,Lucknow,2014,11,0.0,8.8,-8.8,-89.8,0,0
+334,Gujarat,Vadodara,2016,10,6.6,23.2,-16.6,-68.4,1,0
+335,Karnataka,Kalaburagi,2022,9,114.6,68.2,46.4,67.1,19,0
+336,Tamil Nadu,Chennai,2020,8,56.5,60.0,-3.4,-5.6,9,0
+337,Gujarat,Bhavnagar,2012,6,100.6,82.4,18.2,21.8,16,0
+338,Rajasthan,Jodhpur,2016,8,72.8,64.4,8.4,12.8,12,0
+339,Telangana,Karimnagar,2010,4,25.4,7.1,18.2,224.0,4,0
+340,Rajasthan,Udaipur,2020,10,15.5,1.1,14.4,685.9,2,0
+341,Tamil Nadu,Chennai,2016,1,10.1,5.2,4.9,79.0,1,0
+342,Haryana,Gurugram,2024,11,13.1,24.1,-11.0,-43.9,2,0
+343,Andhra Pradesh,Nellore,2021,10,24.3,14.3,10.0,65.6,4,0
+344,Tamil Nadu,Coimbatore,2022,2,50.0,26.3,23.7,86.7,8,0
+345,Rajasthan,Ajmer,2024,7,66.5,127.8,-61.3,-47.6,11,1
+346,Madhya Pradesh,Jabalpur,2013,5,3.3,11.0,-7.8,-64.7,0,0
+347,Rajasthan,Jodhpur,2019,10,11.2,23.4,-12.2,-49.9,1,0
+348,Haryana,Ambala,2021,7,111.0,96.6,14.3,14.7,18,0
+349,Gujarat,Vadodara,2012,9,99.8,87.6,12.2,13.8,16,0
+350,Tamil Nadu,Chennai,2016,11,0.0,8.3,-8.3,-89.2,0,0
+351,Rajasthan,Ajmer,2014,7,102.3,86.2,16.1,18.5,17,0
+352,Punjab,Amritsar,2019,11,0.0,9.1,-9.1,-90.1,0,0
+353,Haryana,Faridabad,2010,1,2.6,23.1,-20.5,-85.0,0,0
+354,Punjab,Ludhiana,2020,1,30.4,28.5,1.8,6.2,5,0
+355,Gujarat,Surat,2013,2,1.3,23.9,-22.6,-90.8,0,0
+356,Uttar Pradesh,Kanpur,2015,7,45.7,50.3,-4.5,-8.8,7,0
+357,Uttar Pradesh,Allahabad,2020,2,7.6,0.6,7.0,436.8,1,0
+358,Telangana,Karimnagar,2022,1,34.3,20.8,13.6,62.3,5,0
+359,Punjab,Bathinda,2019,11,9.1,2.1,6.9,219.2,1,0
+360,Haryana,Hisar,2023,6,114.6,99.5,15.1,15.0,19,0
+361,Uttar Pradesh,Agra,2020,8,111.5,77.2,34.3,43.9,18,0
+362,Rajasthan,Bikaner,2014,8,104.4,98.7,5.6,5.7,17,0
+363,Haryana,Gurugram,2015,11,0.0,24.2,-24.2,-96.0,0,0
+364,Andhra Pradesh,Vijayawada,2020,8,132.9,116.9,16.0,13.6,22,0
+365,Telangana,Karimnagar,2011,8,171.4,144.6,26.8,18.4,28,0
+366,Telangana,Khammam,2021,11,6.0,3.8,2.2,45.8,0,0
+367,Haryana,Faridabad,2013,2,23.3,27.1,-3.8,-13.5,3,0
+368,Maharashtra,Nagpur,2020,5,16.6,22.6,-6.0,-25.5,2,0
+369,Karnataka,Belagavi,2010,12,0.0,3.4,-3.4,-77.4,0,0
+370,Andhra Pradesh,Nellore,2010,2,47.2,20.2,27.0,127.3,7,0
+371,Karnataka,Kalaburagi,2013,11,0.8,21.7,-20.9,-92.0,0,0
+372,Haryana,Gurugram,2019,8,116.2,123.3,-7.1,-5.7,19,0
+373,Maharashtra,Solapur,2017,5,2.4,4.9,-2.6,-43.4,0,0
+374,Punjab,Jalandhar,2023,12,3.8,0.2,3.6,284.6,0,0
+375,Uttar Pradesh,Varanasi,2011,5,21.7,6.4,15.3,207.8,3,0
+376,Andhra Pradesh,Nellore,2019,5,0.0,9.1,-9.1,-90.1,0,0
+377,Uttar Pradesh,Kanpur,2022,6,81.4,90.7,-9.2,-10.1,13,0
+378,Telangana,Nizamabad,2013,12,20.6,8.5,12.1,127.5,3,0
+379,Haryana,Faridabad,2023,1,22.8,11.5,11.4,91.5,3,0
+380,Rajasthan,Ajmer,2020,10,0.5,19.5,-19.0,-92.6,0,0
+381,Haryana,Karnal,2013,8,115.4,90.2,25.2,27.6,19,0
+382,Madhya Pradesh,Ujjain,2023,1,8.6,7.8,0.8,9.0,1,0
+383,Punjab,Ludhiana,2018,10,15.6,19.0,-3.4,-17.2,2,0
+384,Andhra Pradesh,Vijayawada,2011,8,152.3,157.9,-5.7,-3.6,25,0
+385,Maharashtra,Nashik,2015,6,101.7,98.7,3.0,3.0,16,0
+386,Bihar,Patna,2013,6,80.3,73.7,6.6,8.8,13,0
+387,Haryana,Faridabad,2016,11,23.6,20.4,3.2,14.7,3,0
+388,Maharashtra,Aurangabad,2013,6,102.8,123.2,-20.4,-16.4,17,0
+389,Karnataka,Belagavi,2019,9,70.5,63.7,6.8,10.5,11,0
+390,Punjab,Jalandhar,2024,12,10.0,0.5,9.5,643.1,1,0
+391,Tamil Nadu,Coimbatore,2015,2,20.2,5.3,14.9,235.8,3,0
+392,Uttar Pradesh,Lucknow,2018,3,31.1,30.3,0.8,2.5,5,0
+393,Maharashtra,Solapur,2012,11,3.0,17.0,-14.1,-77.9,0,0
+394,Tamil Nadu,Coimbatore,2014,3,27.2,9.6,17.5,164.9,4,0
+395,Madhya Pradesh,Gwalior,2014,9,76.8,78.6,-1.9,-2.3,12,0
+396,Haryana,Gurugram,2022,3,16.5,14.1,2.4,15.8,2,0
+397,Telangana,Nizamabad,2011,2,19.2,18.5,0.7,3.7,3,0
+398,Tamil Nadu,Chennai,2017,3,16.0,23.5,-7.5,-30.7,2,0
+399,Maharashtra,Pune,2018,11,7.0,0.7,6.4,382.8,1,0
+400,Haryana,Ambala,2019,1,15.5,24.3,-8.8,-34.7,2,0
+401,Andhra Pradesh,Kurnool,2017,3,1.4,15.6,-14.2,-85.6,0,0
+402,Haryana,Gurugram,2023,2,57.5,23.4,34.1,140.0,9,0
+403,Haryana,Karnal,2017,3,19.9,18.4,1.5,8.0,3,0
+404,Telangana,Hyderabad,2020,4,0.0,9.4,-9.4,-90.3,0,0
+405,Madhya Pradesh,Bhopal,2020,7,109.8,103.6,6.2,6.0,18,0
+406,Rajasthan,Jaipur,2015,11,24.7,7.3,17.4,210.3,4,0
+407,Gujarat,Ahmedabad,2024,9,52.5,58.5,-6.0,-10.1,8,0
+408,Punjab,Bathinda,2017,6,92.1,95.5,-3.4,-3.6,15,0
+409,Punjab,Ludhiana,2023,2,19.4,18.0,1.4,7.3,3,0
+410,Maharashtra,Aurangabad,2013,11,0.0,8.5,-8.5,-89.5,0,0
+411,Maharashtra,Nagpur,2014,3,11.4,20.9,-9.5,-43.4,1,0
+412,Karnataka,Belagavi,2018,3,5.1,5.9,-0.8,-10.9,0,0
+413,Karnataka,Belagavi,2020,6,73.6,63.8,9.8,15.1,12,0
+414,Bihar,Muzaffarpur,2019,3,18.9,9.5,9.4,89.3,3,0
+415,Bihar,Gaya,2010,6,47.3,63.9,-16.7,-25.7,7,0
+416,Madhya Pradesh,Indore,2023,12,34.1,2.9,31.2,793.7,5,0
+417,Rajasthan,Ajmer,2011,5,6.2,6.5,-0.3,-4.5,1,0
+418,Uttar Pradesh,Allahabad,2014,10,23.8,8.4,15.3,162.5,3,0
+419,Uttar Pradesh,Varanasi,2020,12,27.3,15.8,11.4,68.0,4,0
+420,Madhya Pradesh,Gwalior,2018,3,37.6,16.6,21.0,119.7,6,0
+421,Uttar Pradesh,Lucknow,2016,2,13.8,25.2,-11.4,-43.4,2,0
+422,Gujarat,Bhavnagar,2011,9,137.1,124.5,12.5,10.0,22,0
+423,Haryana,Faridabad,2014,6,119.3,109.7,9.6,8.6,19,0
+424,Madhya Pradesh,Bhopal,2016,4,26.9,22.6,4.2,17.9,4,0
+425,Uttar Pradesh,Lucknow,2021,6,71.6,69.5,2.0,2.9,11,0
+426,Maharashtra,Pune,2013,1,43.2,30.3,12.8,41.0,7,0
+427,Gujarat,Vadodara,2014,7,109.7,91.5,18.2,19.7,18,0
+428,Gujarat,Surat,2024,7,89.3,82.8,6.5,7.7,14,0
+429,Maharashtra,Nagpur,2022,4,9.9,9.6,0.3,3.1,1,0
+430,Telangana,Warangal,2010,10,8.5,5.8,2.7,39.7,1,0
+431,Karnataka,Belagavi,2022,2,0.4,1.6,-1.2,-46.5,0,0
+432,Madhya Pradesh,Gwalior,2010,11,41.9,27.0,14.9,53.4,6,0
+433,Tamil Nadu,Madurai,2016,9,97.3,88.9,8.3,9.2,16,0
+434,Telangana,Hyderabad,2024,9,66.6,83.9,-17.3,-20.4,11,0
+435,Punjab,Bathinda,2021,1,19.6,23.1,-3.5,-14.4,3,0
+436,Tamil Nadu,Salem,2017,2,6.5,1.3,5.2,222.1,1,0
+437,Bihar,Darbhanga,2020,5,1.3,16.4,-15.1,-86.8,0,0
+438,Tamil Nadu,Salem,2018,10,31.9,23.4,8.4,34.5,5,0
+439,Madhya Pradesh,Jabalpur,2019,2,11.2,14.9,-3.7,-23.0,1,0
+440,Madhya Pradesh,Bhopal,2020,6,70.1,102.5,-32.5,-31.4,11,0
+441,Haryana,Hisar,2015,8,33.5,54.4,-20.9,-37.8,5,0
+442,Gujarat,Bhavnagar,2016,8,60.6,90.1,-29.5,-32.4,10,0
+443,Gujarat,Bhavnagar,2014,12,15.5,23.0,-7.5,-31.4,2,0
+444,Andhra Pradesh,Guntur,2015,10,17.8,27.9,-10.1,-34.9,2,0
+445,Rajasthan,Bikaner,2015,9,63.9,71.6,-7.6,-10.5,10,0
+446,Punjab,Patiala,2016,10,63.3,24.0,39.3,157.5,10,0
+447,Maharashtra,Pune,2024,8,102.5,124.7,-22.2,-17.7,17,0
+448,Haryana,Hisar,2013,4,15.8,26.9,-11.1,-39.8,2,0
+449,Haryana,Faridabad,2022,1,28.2,20.0,8.2,39.0,4,0
+450,Maharashtra,Pune,2022,8,84.3,82.8,1.5,1.8,14,0
+451,Haryana,Gurugram,2011,5,7.3,7.6,-0.3,-3.8,1,0
+452,Haryana,Gurugram,2016,10,24.7,9.0,15.8,158.4,4,0
+453,Haryana,Hisar,2019,9,126.0,110.0,16.0,14.4,20,0
+454,Uttar Pradesh,Allahabad,2013,2,28.0,16.0,12.0,70.9,4,0
+455,Gujarat,Bhavnagar,2012,1,15.0,12.0,3.0,23.4,2,0
+456,Madhya Pradesh,Ujjain,2012,7,87.7,91.3,-3.6,-3.9,14,0
+457,Gujarat,Surat,2019,4,2.2,9.4,-7.2,-69.4,0,0
+458,Uttar Pradesh,Kanpur,2018,8,79.2,75.3,3.8,5.0,13,0
+459,Karnataka,Kalaburagi,2014,11,0.0,6.2,-6.2,-86.1,0,0
+460,Karnataka,Hubli,2023,10,8.1,0.6,7.5,459.6,1,0
+461,Gujarat,Bhavnagar,2016,4,25.4,0.1,25.3,2213.1,4,0
+462,Andhra Pradesh,Visakhapatnam,2021,6,135.1,133.5,1.6,1.2,22,0
+463,Maharashtra,Solapur,2024,7,122.3,132.6,-10.3,-7.7,20,0
+464,Gujarat,Bhavnagar,2018,7,71.9,67.6,4.3,6.3,11,0
+465,Telangana,Nizamabad,2022,1,19.3,21.7,-2.4,-10.7,3,0
+466,Telangana,Nizamabad,2010,4,16.3,4.6,11.6,206.1,2,0
+467,Uttar Pradesh,Lucknow,2014,4,22.8,23.9,-1.1,-4.3,3,0
+468,Andhra Pradesh,Kurnool,2010,5,33.8,27.7,6.1,21.3,5,0
+469,Haryana,Faridabad,2024,12,26.8,25.2,1.7,6.4,4,0
+470,Karnataka,Belagavi,2015,1,18.7,23.7,-5.0,-20.3,3,0
+471,Haryana,Hisar,2016,8,58.7,62.6,-3.9,-6.1,9,0
+472,Madhya Pradesh,Ujjain,2022,3,46.6,25.5,21.1,79.8,7,0
+473,Haryana,Ambala,2017,11,2.5,5.7,-3.2,-47.6,0,0
+474,Telangana,Khammam,2020,4,13.5,19.4,-5.9,-29.1,2,0
+475,Gujarat,Ahmedabad,2012,1,0.0,13.6,-13.6,-93.1,0,0
+476,Bihar,Bhagalpur,2024,9,96.2,117.3,-21.1,-17.9,16,0
+477,Rajasthan,Jaipur,2021,1,28.5,19.2,9.2,45.6,4,0
+478,Tamil Nadu,Madurai,2024,7,79.6,97.3,-17.7,-18.0,13,0
+479,Rajasthan,Jodhpur,2021,5,17.9,17.3,0.6,3.4,2,0
+480,Uttar Pradesh,Lucknow,2014,8,90.5,97.3,-6.7,-6.9,15,0
+481,Madhya Pradesh,Jabalpur,2013,3,22.5,5.8,16.6,243.6,3,0
+482,Bihar,Bhagalpur,2015,5,28.8,14.1,14.8,98.1,4,0
+483,Tamil Nadu,Madurai,2011,9,71.4,88.3,-16.9,-19.0,11,0
+484,Uttar Pradesh,Agra,2013,10,14.8,0.9,13.9,730.4,2,0
+485,Punjab,Ludhiana,2017,6,84.5,59.0,25.4,42.4,14,0
+486,Andhra Pradesh,Guntur,2017,5,25.0,26.1,-1.1,-3.9,4,0
+487,Madhya Pradesh,Ujjain,2015,9,73.5,104.6,-31.1,-29.5,12,0
+488,Tamil Nadu,Salem,2023,2,45.3,18.4,26.9,139.0,7,0
+489,Rajasthan,Jaipur,2016,6,79.7,53.8,25.9,47.3,13,0
+490,Bihar,Darbhanga,2015,9,51.1,68.6,-17.6,-25.2,8,0
+491,Maharashtra,Pune,2024,3,0.0,17.5,-17.5,-94.6,0,0
+492,Haryana,Hisar,2013,8,93.2,83.0,10.2,12.2,15,0
+493,Uttar Pradesh,Kanpur,2013,2,7.2,7.5,-0.3,-3.9,1,0
+494,Telangana,Karimnagar,2015,3,51.1,19.7,31.4,151.9,8,0
+495,Tamil Nadu,Chennai,2015,12,0.0,2.3,-2.3,-69.5,0,0
+496,Telangana,Nizamabad,2022,12,29.6,23.4,6.2,25.5,4,0
+497,Tamil Nadu,Chennai,2016,3,0.0,12.2,-12.2,-92.4,0,0
+498,Punjab,Ludhiana,2024,10,16.1,12.2,3.9,29.8,2,0
+499,Andhra Pradesh,Kurnool,2014,6,153.1,151.8,1.2,0.8,25,0
+500,Tamil Nadu,Tiruchirappalli,2022,9,45.7,52.7,-7.1,-13.1,7,0
+501,Karnataka,Belagavi,2016,11,0.9,22.3,-21.4,-92.0,0,0
+502,Haryana,Faridabad,2018,6,126.3,88.8,37.6,41.8,21,0
+503,Punjab,Patiala,2018,1,17.9,17.2,0.7,4.1,2,0
+504,Uttar Pradesh,Kanpur,2017,9,41.5,69.8,-28.3,-39.9,6,0
+505,Gujarat,Rajkot,2020,7,45.5,59.2,-13.7,-22.8,7,0
+506,Karnataka,Belagavi,2019,2,16.4,20.6,-4.2,-19.3,2,0
+507,Madhya Pradesh,Bhopal,2012,11,8.0,14.3,-6.3,-41.1,1,0
+508,Gujarat,Vadodara,2021,4,13.8,21.5,-7.7,-34.4,2,0
+509,Punjab,Jalandhar,2017,6,63.6,58.2,5.4,9.2,10,0
+510,Maharashtra,Solapur,2022,3,58.7,24.4,34.3,135.0,9,0
+511,Bihar,Muzaffarpur,2024,12,7.5,18.1,-10.6,-55.6,1,0
+512,Bihar,Muzaffarpur,2010,4,30.6,25.1,5.5,21.1,5,0
+513,Gujarat,Surat,2018,4,25.2,1.8,23.5,851.6,4,0
+514,Punjab,Bathinda,2022,12,21.0,17.1,3.9,21.4,3,0
+515,Maharashtra,Nagpur,2018,12,0.0,7.9,-7.9,-88.8,0,0
+516,Uttar Pradesh,Agra,2019,3,39.3,22.6,16.7,70.4,6,0
+517,Andhra Pradesh,Visakhapatnam,2013,5,11.6,21.0,-9.4,-42.6,1,0
+518,Andhra Pradesh,Visakhapatnam,2021,3,37.9,22.9,15.0,63.0,6,0
+519,Punjab,Ludhiana,2015,12,14.1,0.4,13.7,969.7,2,0
+520,Bihar,Gaya,2010,2,26.2,19.9,6.3,29.9,4,0
+521,Rajasthan,Jaipur,2018,6,75.7,108.9,-33.2,-30.2,12,0
+522,Maharashtra,Aurangabad,2021,7,156.9,153.0,4.0,2.6,26,0
+523,Telangana,Hyderabad,2019,9,98.1,81.3,16.8,20.5,16,0
+524,Haryana,Gurugram,2011,1,0.0,7.4,-7.4,-88.1,0,0
+525,Gujarat,Surat,2022,11,0.0,8.3,-8.3,-89.2,0,0
+526,Maharashtra,Nashik,2021,4,3.8,27.0,-23.2,-82.8,0,0
+527,Tamil Nadu,Salem,2021,4,63.3,29.9,33.4,108.2,10,0
+528,Tamil Nadu,Chennai,2016,12,0.0,9.8,-9.8,-90.8,0,0
+529,Punjab,Bathinda,2017,2,25.1,8.9,16.2,163.1,4,0
+530,Andhra Pradesh,Visakhapatnam,2013,4,60.1,30.5,29.6,93.9,10,0
+531,Bihar,Bhagalpur,2015,6,69.1,81.9,-12.9,-15.5,11,0
+532,Andhra Pradesh,Kurnool,2017,3,0.0,5.2,-5.2,-83.9,0,0
+533,Haryana,Karnal,2020,8,117.6,98.2,19.4,19.5,19,0
+534,Telangana,Khammam,2013,4,0.0,2.1,-2.1,-67.8,0,0
+535,Rajasthan,Ajmer,2012,10,0.0,4.6,-4.6,-82.1,0,0
+536,Haryana,Karnal,2018,8,110.4,94.4,15.9,16.7,18,0
+537,Rajasthan,Ajmer,2018,6,88.4,71.9,16.5,22.6,14,0
+538,Rajasthan,Jodhpur,2022,6,90.5,92.7,-2.2,-2.3,15,0
+539,Haryana,Karnal,2019,9,113.6,93.3,20.3,21.6,18,0
+540,Rajasthan,Ajmer,2020,9,70.8,66.4,4.5,6.6,11,0
+541,Gujarat,Vadodara,2019,12,0.0,4.3,-4.3,-81.1,0,0
+542,Gujarat,Bhavnagar,2019,5,38.1,24.3,13.8,54.6,6,0
+543,Andhra Pradesh,Kurnool,2012,7,93.1,121.5,-28.3,-23.1,15,0
+544,Tamil Nadu,Salem,2023,3,0.0,4.5,-4.5,-82.0,0,0
+545,Telangana,Karimnagar,2014,7,80.3,82.8,-2.5,-3.0,13,0
+546,Telangana,Warangal,2022,11,13.2,15.2,-2.1,-12.8,2,0
+547,Madhya Pradesh,Indore,2023,12,5.0,12.4,-7.3,-54.9,0,0
+548,Rajasthan,Udaipur,2010,1,5.9,14.9,-8.9,-56.4,0,0
+549,Tamil Nadu,Madurai,2020,10,9.1,10.0,-1.0,-8.9,1,0
+550,Karnataka,Mysuru,2020,6,53.8,55.4,-1.6,-2.8,8,0
+551,Gujarat,Bhavnagar,2024,11,10.1,2.6,7.5,206.9,1,0
+552,Telangana,Karimnagar,2023,7,149.2,97.7,51.5,52.1,24,0
+553,Tamil Nadu,Chennai,2021,12,28.2,28.6,-0.4,-1.3,4,0
+554,Bihar,Gaya,2010,7,68.6,85.3,-16.7,-19.4,11,0
+555,Tamil Nadu,Chennai,2013,1,0.0,13.8,-13.8,-93.3,0,0
+556,Rajasthan,Bikaner,2019,9,114.7,101.6,13.1,12.8,19,0
+557,Maharashtra,Pune,2015,4,40.2,22.9,17.3,72.2,6,0
+558,Haryana,Faridabad,2016,8,98.4,66.2,32.2,47.9,16,0
+559,Punjab,Ludhiana,2013,3,16.4,2.8,13.6,361.1,2,0
+560,Madhya Pradesh,Ujjain,2023,2,5.8,18.0,-12.1,-63.9,0,0
+561,Haryana,Karnal,2016,8,56.6,69.5,-12.9,-18.3,9,0
+562,Punjab,Ludhiana,2015,2,3.7,12.4,-8.6,-64.5,0,0
+563,Andhra Pradesh,Nellore,2011,7,63.8,106.7,-43.0,-39.9,10,1
+564,Telangana,Hyderabad,2014,5,49.1,24.8,24.3,94.0,8,0
+565,Uttar Pradesh,Lucknow,2024,5,25.5,15.9,9.6,56.5,4,0
+566,Gujarat,Ahmedabad,2012,12,0.7,0.7,0.1,3.3,0,0
+567,Gujarat,Rajkot,2021,6,122.7,113.5,9.2,8.0,20,0
+568,Karnataka,Bengaluru,2018,5,30.1,19.8,10.3,49.4,5,0
+569,Punjab,Bathinda,2017,1,4.5,4.6,-0.1,-1.9,0,0
+570,Bihar,Patna,2019,11,37.6,17.0,20.6,114.3,6,0
+571,Andhra Pradesh,Vijayawada,2017,10,56.0,31.9,24.0,73.0,9,0
+572,Madhya Pradesh,Indore,2011,6,40.8,68.4,-27.6,-39.8,6,0
+573,Bihar,Patna,2018,2,0.0,2.1,-2.1,-67.6,0,0
+574,Haryana,Hisar,2015,1,14.9,10.3,4.6,41.1,2,0
+575,Andhra Pradesh,Visakhapatnam,2010,5,18.0,15.8,2.2,12.9,3,0
+576,Andhra Pradesh,Nellore,2020,9,151.6,148.0,3.6,2.4,25,0
+577,Karnataka,Belagavi,2011,3,15.6,11.5,4.1,32.9,2,0
+578,Telangana,Karimnagar,2022,1,28.1,21.4,6.7,30.2,4,0
+579,Telangana,Khammam,2023,9,168.5,120.7,47.8,39.3,28,0
+580,Madhya Pradesh,Gwalior,2010,5,3.9,0.7,3.2,185.2,0,0
+581,Rajasthan,Udaipur,2023,7,78.5,65.3,13.3,20.0,13,0
+582,Haryana,Faridabad,2024,4,23.0,10.7,12.3,105.4,3,0
+583,Karnataka,Hubli,2018,6,114.6,119.6,-5.0,-4.1,19,0
+584,Madhya Pradesh,Bhopal,2011,1,5.4,2.5,2.8,79.2,0,0
+585,Tamil Nadu,Coimbatore,2010,11,52.9,21.7,31.3,138.0,8,0
+586,Tamil Nadu,Salem,2013,10,32.8,12.5,20.2,149.4,5,0
+587,Andhra Pradesh,Vijayawada,2017,6,91.3,93.4,-2.1,-2.2,15,0
+588,Telangana,Karimnagar,2022,6,159.0,118.3,40.7,34.1,26,0
+589,Uttar Pradesh,Lucknow,2014,4,35.7,13.2,22.4,157.4,5,0
+590,Haryana,Faridabad,2014,1,43.3,22.6,20.7,87.9,7,0
+591,Bihar,Muzaffarpur,2021,12,40.2,17.9,22.3,117.6,6,0
+592,Gujarat,Ahmedabad,2016,2,23.9,15.6,8.3,50.2,3,0
+593,Maharashtra,Aurangabad,2013,9,167.6,157.5,10.2,6.4,27,0
+594,Gujarat,Rajkot,2021,12,12.6,16.5,-3.9,-22.1,2,0
+595,Andhra Pradesh,Visakhapatnam,2015,10,4.3,29.4,-25.1,-82.6,0,0
+596,Tamil Nadu,Tiruchirappalli,2010,6,117.7,114.8,2.8,2.5,19,0
+597,Bihar,Muzaffarpur,2023,5,20.1,6.9,13.2,166.5,3,0
+598,Rajasthan,Ajmer,2015,10,0.0,3.1,-3.1,-75.9,0,0
+599,Maharashtra,Nagpur,2021,9,180.6,169.4,11.2,6.6,28,0
+600,Karnataka,Mysuru,2020,4,16.2,6.4,9.8,131.5,2,0
+601,Madhya Pradesh,Bhopal,2015,7,56.6,55.3,1.3,2.3,9,0
+602,Gujarat,Surat,2016,7,41.3,78.2,-36.9,-46.6,6,0
+603,Bihar,Darbhanga,2013,4,5.8,6.2,-0.5,-6.6,0,0
+604,Madhya Pradesh,Ujjain,2022,7,58.1,75.0,-16.9,-22.3,9,0
+605,Madhya Pradesh,Indore,2017,6,90.9,70.1,20.9,29.4,15,0
+606,Rajasthan,Jaipur,2018,10,0.0,11.4,-11.4,-91.9,0,0
+607,Gujarat,Ahmedabad,2012,7,83.1,96.8,-13.7,-14.0,13,0
+608,Haryana,Karnal,2010,4,0.0,6.1,-6.1,-86.0,0,0
+609,Telangana,Nizamabad,2017,3,22.4,4.0,18.4,363.8,3,0
+610,Madhya Pradesh,Gwalior,2022,8,117.2,102.8,14.4,13.9,19,0
+611,Tamil Nadu,Coimbatore,2021,2,41.9,25.3,16.6,63.2,6,0
+612,Tamil Nadu,Chennai,2023,2,0.0,2.2,-2.2,-69.1,0,0
+613,Madhya Pradesh,Indore,2022,10,26.2,21.6,4.6,20.3,4,0
+614,Rajasthan,Ajmer,2015,2,0.0,1.4,-1.4,-58.7,0,0
+615,Tamil Nadu,Chennai,2013,6,101.0,98.7,2.3,2.3,16,0
+616,Telangana,Khammam,2018,9,111.2,112.1,-0.9,-0.8,18,0
+617,Maharashtra,Solapur,2018,8,129.1,158.7,-29.6,-18.5,21,0
+618,Uttar Pradesh,Kanpur,2015,12,0.0,4.8,-4.8,-82.8,0,0
+619,Gujarat,Bhavnagar,2023,11,58.7,28.7,30.0,100.9,9,0
+620,Rajasthan,Jaipur,2014,7,69.2,63.9,5.3,8.1,11,0
+621,Gujarat,Rajkot,2010,3,12.3,10.9,1.4,11.8,2,0
+622,Punjab,Jalandhar,2023,4,0.0,9.2,-9.2,-90.2,0,0
+623,Tamil Nadu,Tiruchirappalli,2015,9,63.6,60.2,3.5,5.7,10,0
+624,Tamil Nadu,Salem,2021,7,67.5,85.7,-18.2,-21.0,11,0
+625,Gujarat,Vadodara,2018,2,13.3,23.8,-10.5,-42.3,2,0
+626,Rajasthan,Jodhpur,2020,12,19.3,26.8,-7.4,-26.7,3,0
+627,Karnataka,Belagavi,2014,1,19.2,5.4,13.9,216.5,3,0
+628,Maharashtra,Nashik,2013,1,14.5,19.7,-5.2,-25.2,2,0
+629,Haryana,Faridabad,2015,12,26.8,10.4,16.4,142.9,4,0
+630,Bihar,Darbhanga,2016,8,44.2,56.6,-12.4,-21.5,7,0
+631,Uttar Pradesh,Lucknow,2013,12,16.5,23.6,-7.1,-28.8,2,0
+632,Karnataka,Bengaluru,2023,3,0.0,1.7,-1.7,-62.5,0,0
+633,Madhya Pradesh,Bhopal,2010,12,0.0,4.1,-4.1,-80.4,0,0
+634,Tamil Nadu,Madurai,2019,8,102.5,91.9,10.5,11.3,17,0
+635,Gujarat,Rajkot,2017,9,98.9,67.9,31.0,45.0,16,0
+636,Andhra Pradesh,Vijayawada,2017,5,38.0,13.6,24.4,166.5,6,0
+637,Madhya Pradesh,Ujjain,2016,9,47.0,44.3,2.7,5.9,7,0
+638,Rajasthan,Jodhpur,2019,6,87.3,95.4,-8.1,-8.4,14,0
+639,Punjab,Ludhiana,2019,4,23.1,14.9,8.3,52.0,3,0
+640,Karnataka,Mysuru,2021,9,74.4,59.7,14.7,24.2,12,0
+641,Telangana,Karimnagar,2014,5,23.9,27.0,-3.1,-11.0,3,0
+642,Rajasthan,Jaipur,2022,7,50.9,66.4,-15.5,-22.9,8,0
+643,Bihar,Bhagalpur,2018,1,19.1,28.8,-9.7,-32.6,3,0
+644,Bihar,Gaya,2021,6,47.8,50.4,-2.5,-4.9,7,0
+645,Andhra Pradesh,Guntur,2015,6,70.2,81.1,-10.9,-13.3,11,0
+646,Andhra Pradesh,Vijayawada,2015,8,169.2,124.6,44.6,35.5,28,0
+647,Rajasthan,Bikaner,2018,3,0.0,7.1,-7.1,-87.7,0,0
+648,Punjab,Patiala,2024,4,39.0,18.6,20.4,104.5,6,0
+649,Haryana,Faridabad,2022,1,45.4,24.0,21.4,85.8,7,0
+650,Punjab,Amritsar,2016,9,53.0,65.0,-12.0,-18.1,8,0
+651,Rajasthan,Udaipur,2023,7,44.8,63.1,-18.3,-28.6,7,0
+652,Punjab,Ludhiana,2024,2,42.4,26.3,16.1,58.9,7,0
+653,Bihar,Darbhanga,2016,9,111.0,102.0,8.9,8.7,18,0
+654,Gujarat,Ahmedabad,2014,12,0.0,12.3,-12.3,-92.5,0,0
+655,Maharashtra,Nashik,2023,12,0.0,21.2,-21.2,-95.5,0,0
+656,Haryana,Karnal,2012,9,86.0,89.5,-3.5,-3.8,14,0
+657,Tamil Nadu,Coimbatore,2017,11,16.8,8.4,8.4,89.2,2,0
+658,Bihar,Bhagalpur,2023,10,20.3,13.8,6.5,44.0,3,0
+659,Karnataka,Bengaluru,2016,11,3.5,0.7,2.8,161.9,0,0
+660,Uttar Pradesh,Lucknow,2016,7,64.2,62.1,2.1,3.4,10,0
+661,Bihar,Gaya,2013,8,117.1,109.5,7.7,6.9,19,0
+662,Tamil Nadu,Madurai,2023,6,93.3,82.7,10.6,12.7,15,0
+663,Madhya Pradesh,Bhopal,2015,6,83.0,70.6,12.5,17.4,13,0
+664,Uttar Pradesh,Kanpur,2017,6,41.1,43.7,-2.6,-5.9,6,0
+665,Andhra Pradesh,Nellore,2022,7,71.4,77.0,-5.7,-7.3,11,0
+666,Madhya Pradesh,Indore,2011,3,33.8,11.6,22.2,175.8,5,0
+667,Madhya Pradesh,Indore,2020,3,23.9,21.3,2.6,11.6,3,0
+668,Gujarat,Bhavnagar,2010,4,15.0,14.9,0.1,0.9,2,0
+669,Gujarat,Bhavnagar,2024,3,0.0,17.1,-17.1,-94.5,0,0
+670,Haryana,Ambala,2019,3,28.2,16.9,11.3,62.9,4,0
+671,Tamil Nadu,Chennai,2012,2,0.0,28.8,-28.8,-96.6,0,0
+672,Tamil Nadu,Tiruchirappalli,2017,7,72.2,68.3,3.9,5.6,12,0
+673,Punjab,Jalandhar,2019,4,9.0,26.8,-17.8,-64.1,1,0
+674,Bihar,Patna,2014,5,36.1,26.5,9.6,34.9,6,0
+675,Haryana,Karnal,2022,12,10.9,33.5,-22.6,-65.4,1,0
+676,Haryana,Hisar,2019,4,0.9,2.1,-1.2,-38.8,0,0
+677,Rajasthan,Jaipur,2016,9,104.9,83.6,21.4,25.3,17,0
+678,Gujarat,Surat,2015,11,34.6,7.1,27.5,341.9,5,0
+679,Bihar,Patna,2017,3,18.5,14.2,4.3,28.6,3,0
+680,Andhra Pradesh,Kurnool,2016,9,86.5,94.1,-7.6,-8.0,14,0
+681,Haryana,Hisar,2018,8,84.2,105.3,-21.2,-19.9,14,0
+682,Bihar,Patna,2018,10,15.1,14.4,0.7,4.4,2,0
+683,Telangana,Karimnagar,2017,6,116.7,118.5,-1.7,-1.4,19,0
+684,Uttar Pradesh,Agra,2021,7,82.8,72.0,10.7,14.7,13,0
+685,Telangana,Warangal,2014,4,23.2,21.1,2.1,9.3,3,0
+686,Andhra Pradesh,Visakhapatnam,2015,12,31.4,20.9,10.5,48.1,5,0
+687,Haryana,Gurugram,2022,3,9.5,10.9,-1.4,-12.1,1,0
+688,Madhya Pradesh,Jabalpur,2020,9,120.0,87.6,32.5,36.7,20,0
+689,Uttar Pradesh,Kanpur,2017,1,20.8,7.9,12.9,145.5,3,0
+690,Punjab,Patiala,2012,6,110.0,112.8,-2.8,-2.5,18,0
+691,Uttar Pradesh,Allahabad,2022,5,5.8,12.0,-6.3,-48.0,0,0
+692,Karnataka,Bengaluru,2019,10,19.3,15.2,4.1,25.1,3,0
+693,Telangana,Khammam,2017,4,20.8,7.2,13.6,167.2,3,0
+694,Maharashtra,Nagpur,2020,3,9.0,17.8,-8.8,-47.0,1,0
+695,Madhya Pradesh,Bhopal,2014,4,9.6,18.5,-8.9,-45.8,1,0
+696,Haryana,Faridabad,2020,6,86.1,70.5,15.6,21.8,14,0
+697,Punjab,Patiala,2022,1,16.1,24.0,-7.8,-31.4,2,0
+698,Andhra Pradesh,Visakhapatnam,2014,4,5.0,19.3,-14.2,-70.2,0,0
+699,Punjab,Jalandhar,2019,10,11.7,15.3,-3.6,-22.4,1,0
+700,Andhra Pradesh,Kurnool,2013,5,16.4,3.7,12.7,267.2,2,0
+701,Tamil Nadu,Chennai,2021,2,3.0,31.8,-28.8,-87.7,0,0
+702,Bihar,Patna,2012,1,1.3,9.2,-7.9,-77.4,0,0
+703,Gujarat,Vadodara,2024,4,28.9,18.8,10.1,51.1,4,0
+704,Bihar,Darbhanga,2014,9,109.6,93.8,15.8,16.7,18,0
+705,Telangana,Hyderabad,2019,10,10.6,19.4,-8.8,-43.0,1,0
+706,Andhra Pradesh,Guntur,2013,12,15.8,4.4,11.4,210.8,2,0
+707,Tamil Nadu,Tiruchirappalli,2018,11,28.2,17.4,10.8,58.6,4,0
+708,Maharashtra,Nashik,2023,8,83.1,89.2,-6.1,-6.7,13,0
+709,Haryana,Faridabad,2017,9,97.2,104.1,-6.9,-6.6,16,0
+710,Haryana,Ambala,2016,5,0.0,8.5,-8.5,-89.4,0,0
+711,Tamil Nadu,Coimbatore,2010,5,10.9,24.2,-13.3,-52.9,1,0
+712,Bihar,Muzaffarpur,2012,11,6.6,22.8,-16.2,-68.0,1,0
+713,Uttar Pradesh,Lucknow,2014,2,3.3,4.8,-1.5,-25.2,0,0
+714,Tamil Nadu,Salem,2023,2,23.1,8.4,14.7,155.6,3,0
+715,Maharashtra,Nashik,2017,4,32.3,15.6,16.7,100.7,5,0
+716,Tamil Nadu,Salem,2019,3,27.2,22.7,4.5,18.9,4,0
+717,Rajasthan,Jaipur,2013,3,41.8,23.0,18.8,78.3,6,0
+718,Rajasthan,Bikaner,2022,4,2.6,1.4,1.2,52.3,0,0
+719,Telangana,Karimnagar,2017,7,134.7,144.9,-10.3,-7.0,22,0
+720,Haryana,Gurugram,2020,4,0.0,19.2,-19.2,-95.1,0,0
+721,Madhya Pradesh,Jabalpur,2024,8,64.2,56.0,8.1,14.3,10,0
+722,Rajasthan,Jodhpur,2016,5,0.0,13.9,-13.9,-93.3,0,0
+723,Telangana,Warangal,2019,8,165.9,149.0,17.0,11.3,27,0
+724,Karnataka,Mysuru,2016,4,5.4,25.3,-19.9,-75.7,0,0
+725,Andhra Pradesh,Vijayawada,2023,10,15.6,12.8,2.7,19.7,2,0
+726,Bihar,Darbhanga,2017,1,0.0,15.3,-15.3,-93.8,0,0
+727,Karnataka,Mysuru,2020,12,5.8,5.2,0.6,10.2,0,0
+728,Uttar Pradesh,Kanpur,2014,12,1.4,13.8,-12.4,-83.6,0,0
+729,Gujarat,Rajkot,2014,12,39.3,21.1,18.2,82.2,6,0
+730,Telangana,Warangal,2014,8,161.8,128.4,33.4,25.8,26,0
+731,Tamil Nadu,Chennai,2024,6,75.3,48.7,26.6,53.6,12,0
+732,Gujarat,Vadodara,2023,4,0.0,8.5,-8.5,-89.5,0,0
+733,Rajasthan,Bikaner,2012,12,26.1,27.9,-1.8,-6.2,4,0
+734,Andhra Pradesh,Visakhapatnam,2013,4,14.3,12.2,2.0,15.2,2,0
+735,Bihar,Gaya,2011,5,22.6,8.8,13.7,140.1,3,0
+736,Gujarat,Ahmedabad,2018,6,98.0,94.3,3.7,3.9,16,0
+737,Maharashtra,Solapur,2014,10,31.3,15.3,15.9,97.4,5,0
+738,Rajasthan,Jaipur,2017,11,0.0,7.4,-7.4,-88.2,0,0
+739,Andhra Pradesh,Nellore,2021,7,127.7,97.7,30.0,30.4,21,0
+740,Maharashtra,Pune,2023,4,26.2,19.2,7.0,34.6,4,0
+741,Gujarat,Rajkot,2010,5,17.6,26.1,-8.5,-31.3,2,0
+742,Tamil Nadu,Chennai,2016,2,0.0,2.6,-2.6,-72.0,0,0
+743,Punjab,Bathinda,2023,10,0.0,2.9,-2.9,-74.5,0,0
+744,Maharashtra,Solapur,2024,10,20.2,22.6,-2.3,-9.9,3,0
+745,Uttar Pradesh,Agra,2018,11,0.0,7.8,-7.8,-88.6,0,0
+746,Karnataka,Bengaluru,2013,4,0.0,6.3,-6.3,-86.3,0,0
+747,Bihar,Muzaffarpur,2012,10,38.3,28.1,10.1,34.8,6,0
+748,Punjab,Ludhiana,2012,7,50.4,58.5,-8.1,-13.5,8,0
+749,Uttar Pradesh,Agra,2011,3,0.0,4.3,-4.3,-81.2,0,0
+750,Telangana,Karimnagar,2018,10,36.1,23.9,12.1,48.6,6,0
+751,Karnataka,Kalaburagi,2020,12,22.6,4.0,18.6,373.4,3,0
+752,Madhya Pradesh,Jabalpur,2022,9,59.7,53.7,6.0,11.0,9,0
+753,Uttar Pradesh,Allahabad,2016,12,19.3,25.0,-5.7,-21.8,3,0
+754,Telangana,Nizamabad,2021,1,10.9,9.8,1.2,11.0,1,0
+755,Andhra Pradesh,Vijayawada,2012,9,155.6,160.9,-5.3,-3.3,25,0
+756,Haryana,Ambala,2014,4,0.0,4.3,-4.3,-81.2,0,0
+757,Uttar Pradesh,Allahabad,2018,1,11.5,8.4,3.0,32.3,1,0
+758,Madhya Pradesh,Bhopal,2020,4,5.3,6.1,-0.8,-11.7,0,0
+759,Telangana,Hyderabad,2014,9,154.6,135.3,19.3,14.1,25,0
+760,Andhra Pradesh,Nellore,2017,7,94.8,86.2,8.6,9.9,15,0
+761,Andhra Pradesh,Guntur,2023,10,31.0,28.0,3.0,10.2,5,0
+762,Madhya Pradesh,Jabalpur,2024,2,35.9,14.8,21.1,133.7,5,0
+763,Maharashtra,Pune,2016,12,0.0,6.0,-6.0,-85.8,0,0
+764,Bihar,Gaya,2024,8,105.0,78.3,26.7,33.7,17,0
+765,Uttar Pradesh,Kanpur,2013,5,34.3,20.1,14.1,66.9,5,0
+766,Punjab,Jalandhar,2018,3,35.9,13.8,22.1,148.9,5,0
+767,Karnataka,Bengaluru,2017,6,85.1,85.4,-0.3,-0.4,14,0
+768,Gujarat,Ahmedabad,2016,12,28.6,25.1,3.5,13.5,4,0
+769,Karnataka,Bengaluru,2018,1,42.5,28.7,13.8,46.6,7,0
+770,Maharashtra,Aurangabad,2017,11,33.1,20.2,12.9,61.0,5,0
+771,Karnataka,Belagavi,2017,12,39.0,18.0,21.0,110.4,6,0
+772,Haryana,Faridabad,2015,12,22.2,11.5,10.7,86.0,3,0
+773,Uttar Pradesh,Lucknow,2014,3,42.6,29.5,13.1,43.1,7,0
+774,Haryana,Gurugram,2017,2,16.1,0.6,15.5,967.3,2,0
+775,Madhya Pradesh,Bhopal,2021,12,0.0,5.5,-5.5,-84.7,0,0
+776,Rajasthan,Bikaner,2012,8,89.0,96.1,-7.1,-7.3,14,0
+777,Haryana,Karnal,2020,6,88.9,102.7,-13.8,-13.3,14,0
+778,Bihar,Darbhanga,2015,3,14.3,22.0,-7.7,-33.6,2,0
+779,Karnataka,Belagavi,2010,1,10.2,16.4,-6.1,-35.4,1,0
+780,Maharashtra,Aurangabad,2015,3,23.5,22.8,0.7,3.0,3,0
+781,Madhya Pradesh,Ujjain,2014,9,114.0,100.5,13.5,13.3,18,0
+782,Andhra Pradesh,Visakhapatnam,2012,3,9.7,33.3,-23.6,-68.7,1,0
+783,Gujarat,Vadodara,2018,8,42.4,77.8,-35.3,-44.9,7,0
+784,Madhya Pradesh,Indore,2023,1,0.3,18.2,-17.9,-93.1,0,0
+785,Gujarat,Vadodara,2023,12,0.0,5.5,-5.5,-84.6,0,0
+786,Telangana,Warangal,2011,10,0.0,4.0,-4.0,-80.0,0,0
+787,Maharashtra,Solapur,2014,7,92.5,68.7,23.7,34.0,15,0
+788,Gujarat,Surat,2018,1,27.1,8.9,18.2,183.2,4,0
+789,Maharashtra,Nashik,2022,3,37.4,20.6,16.8,77.5,6,0
+790,Madhya Pradesh,Gwalior,2014,6,52.8,78.6,-25.8,-32.4,8,0
+791,Andhra Pradesh,Visakhapatnam,2012,5,30.0,12.6,17.4,127.5,4,0
+792,Tamil Nadu,Chennai,2024,7,98.6,115.9,-17.3,-14.8,16,0
+793,Tamil Nadu,Coimbatore,2023,3,14.9,13.3,1.6,10.9,2,0
+794,Maharashtra,Nagpur,2012,11,35.9,10.4,25.5,224.4,5,0
+795,Uttar Pradesh,Lucknow,2018,11,51.0,23.6,27.4,111.7,8,0
+796,Karnataka,Kalaburagi,2024,3,0.0,0.3,-0.3,-23.0,0,0
+797,Tamil Nadu,Madurai,2017,8,121.3,98.1,23.3,23.5,20,0
+798,Haryana,Karnal,2021,1,23.8,25.0,-1.2,-4.8,3,0
+799,Bihar,Bhagalpur,2012,9,81.6,71.0,10.6,14.7,13,0
+800,Gujarat,Ahmedabad,2016,2,17.8,8.4,9.4,99.5,2,0
+801,Madhya Pradesh,Jabalpur,2023,4,51.2,24.7,26.5,103.1,8,0
+802,Madhya Pradesh,Ujjain,2016,6,105.4,107.3,-1.9,-1.8,17,0
+803,Uttar Pradesh,Varanasi,2021,10,25.6,20.0,5.6,26.5,4,0
+804,Bihar,Bhagalpur,2018,11,16.8,14.5,2.3,15.0,2,0
+805,Bihar,Bhagalpur,2019,9,55.0,53.5,1.5,2.8,9,0
+806,Andhra Pradesh,Kurnool,2012,9,142.2,144.2,-2.1,-1.4,23,0
+807,Bihar,Bhagalpur,2010,2,34.4,22.0,12.3,53.5,5,0
+808,Haryana,Gurugram,2014,6,97.5,82.3,15.2,18.3,16,0
+809,Uttar Pradesh,Kanpur,2016,4,24.3,13.5,10.7,73.7,4,0
+810,Haryana,Hisar,2022,10,0.0,13.9,-13.9,-93.3,0,0
+811,Tamil Nadu,Coimbatore,2014,1,27.6,28.4,-0.9,-2.9,4,0
+812,Tamil Nadu,Chennai,2013,1,21.4,12.3,9.1,68.8,3,0
+813,Andhra Pradesh,Vijayawada,2016,10,17.1,25.6,-8.5,-32.0,2,0
+814,Bihar,Bhagalpur,2023,7,61.4,68.2,-6.8,-9.8,10,0
+815,Bihar,Muzaffarpur,2023,3,23.9,32.1,-8.2,-24.8,3,0
+816,Telangana,Khammam,2017,6,88.7,137.0,-48.3,-35.0,14,1
+817,Uttar Pradesh,Allahabad,2013,3,21.6,22.5,-0.9,-3.8,3,0
+818,Maharashtra,Aurangabad,2023,2,2.5,23.2,-20.6,-85.4,0,0
+819,Andhra Pradesh,Kurnool,2020,4,0.0,10.6,-10.6,-91.4,0,0
+820,Bihar,Muzaffarpur,2023,9,90.8,76.8,14.0,18.0,15,0
+821,Telangana,Warangal,2014,9,141.7,166.2,-24.5,-14.7,23,0
+822,Maharashtra,Solapur,2024,5,23.2,24.9,-1.8,-6.8,3,0
+823,Uttar Pradesh,Agra,2015,6,38.3,52.1,-13.9,-26.1,6,0
+824,Maharashtra,Nagpur,2015,11,23.2,5.1,18.1,297.5,3,0
+825,Maharashtra,Nagpur,2016,5,6.8,23.4,-16.6,-68.2,1,0
+826,Telangana,Nizamabad,2012,7,104.4,89.5,14.8,16.4,17,0
+827,Andhra Pradesh,Vijayawada,2020,8,144.3,164.2,-19.9,-12.1,24,0
+828,Haryana,Gurugram,2018,10,0.0,1.9,-1.9,-65.7,0,0
+829,Gujarat,Bhavnagar,2017,4,20.7,22.6,-1.9,-8.0,3,0
+830,Gujarat,Rajkot,2011,10,0.0,7.8,-7.8,-88.6,0,0
+831,Tamil Nadu,Salem,2010,11,9.3,13.5,-4.2,-29.2,1,0
+832,Gujarat,Ahmedabad,2017,5,0.0,9.5,-9.5,-90.5,0,0
+833,Tamil Nadu,Coimbatore,2021,3,18.2,19.3,-1.1,-5.3,3,0
+834,Bihar,Gaya,2023,5,0.0,1.6,-1.6,-61.8,0,0
+835,Gujarat,Ahmedabad,2019,3,19.0,0.1,18.8,1676.6,3,0
+836,Uttar Pradesh,Allahabad,2013,3,14.1,18.1,-4.0,-20.8,2,0
+837,Tamil Nadu,Madurai,2024,1,37.2,15.8,21.3,127.0,6,0
+838,Madhya Pradesh,Gwalior,2018,8,66.7,51.2,15.5,29.8,11,0
+839,Karnataka,Bengaluru,2021,5,4.9,16.5,-11.6,-66.0,0,0
+840,Maharashtra,Nagpur,2024,12,0.0,12.4,-12.4,-92.5,0,0
+841,Karnataka,Hubli,2015,9,92.0,92.8,-0.8,-0.9,15,0
+842,Madhya Pradesh,Indore,2023,6,68.6,75.2,-6.6,-8.7,11,0
+843,Haryana,Faridabad,2019,4,8.0,3.5,4.5,100.7,1,0
+844,Andhra Pradesh,Guntur,2024,2,28.4,30.4,-1.9,-6.1,4,0
+845,Uttar Pradesh,Allahabad,2011,7,77.3,68.3,9.0,13.0,12,0
+846,Bihar,Patna,2015,7,82.5,117.5,-35.0,-29.5,13,0
+847,Punjab,Ludhiana,2017,5,15.1,10.7,4.4,37.8,2,0
+848,Rajasthan,Ajmer,2012,1,0.8,24.3,-23.5,-92.7,0,0
+849,Tamil Nadu,Coimbatore,2024,8,56.4,80.0,-23.6,-29.2,9,0
+850,Punjab,Amritsar,2023,6,56.2,66.2,-10.1,-15.0,9,0
+851,Tamil Nadu,Salem,2020,1,25.2,20.8,4.4,20.4,4,0
+852,Telangana,Nizamabad,2013,9,125.7,116.3,9.4,8.0,20,0
+853,Andhra Pradesh,Nellore,2018,12,17.2,6.9,10.3,130.0,2,0
+854,Andhra Pradesh,Vijayawada,2022,3,33.6,27.0,6.6,23.6,5,0
+855,Uttar Pradesh,Allahabad,2020,1,0.0,12.6,-12.6,-92.7,0,0
+856,Telangana,Karimnagar,2012,7,158.2,161.7,-3.5,-2.2,26,0
+857,Tamil Nadu,Chennai,2018,4,26.4,19.3,7.0,34.4,4,0
+858,Telangana,Khammam,2010,10,56.7,31.3,25.4,78.8,9,0
+859,Bihar,Gaya,2020,6,115.6,95.3,20.2,21.0,19,0
+860,Karnataka,Bengaluru,2010,5,22.9,9.5,13.4,127.9,3,0
+861,Gujarat,Surat,2018,3,12.0,17.5,-5.5,-29.6,2,0
+862,Karnataka,Bengaluru,2024,2,12.8,7.7,5.1,59.0,2,0
+863,Uttar Pradesh,Kanpur,2019,12,25.3,9.0,16.3,163.4,4,0
+864,Rajasthan,Udaipur,2015,3,24.3,21.8,2.6,11.3,4,0
+865,Karnataka,Bengaluru,2010,8,79.7,89.4,-9.7,-10.7,13,0
+866,Telangana,Hyderabad,2011,2,28.6,1.3,27.3,1190.9,4,0
+867,Tamil Nadu,Tiruchirappalli,2013,3,1.9,7.2,-5.3,-64.7,0,0
+868,Tamil Nadu,Coimbatore,2021,7,77.0,85.2,-8.2,-9.5,12,0
+869,Gujarat,Rajkot,2022,8,87.0,59.4,27.6,45.8,14,0
+870,Uttar Pradesh,Lucknow,2015,12,24.4,22.7,1.7,7.3,4,0
+871,Andhra Pradesh,Kurnool,2010,5,3.4,10.9,-7.5,-62.7,0,0
+872,Gujarat,Surat,2023,9,77.4,68.0,9.4,13.6,12,0
+873,Bihar,Bhagalpur,2016,4,8.7,14.3,-5.6,-36.8,1,0
+874,Rajasthan,Jaipur,2023,4,31.6,12.2,19.4,146.7,5,0
+875,Karnataka,Kalaburagi,2024,4,1.0,1.2,-0.2,-9.8,0,0
+876,Maharashtra,Aurangabad,2017,6,93.6,94.3,-0.7,-0.7,15,0
+877,Rajasthan,Udaipur,2013,8,44.9,54.3,-9.4,-17.0,7,0
+878,Haryana,Karnal,2016,6,101.7,93.8,7.9,8.3,16,0
+879,Uttar Pradesh,Allahabad,2014,6,81.4,66.1,15.3,22.9,13,0
+880,Andhra Pradesh,Guntur,2021,3,43.0,7.6,35.4,412.2,7,0
+881,Maharashtra,Pune,2017,3,38.9,5.0,33.9,565.5,6,0
+882,Tamil Nadu,Coimbatore,2019,3,6.0,3.1,2.9,70.9,0,0
+883,Punjab,Ludhiana,2017,8,91.9,68.4,23.5,33.8,15,0
+884,Tamil Nadu,Chennai,2012,10,16.4,2.6,13.8,384.4,2,0
+885,Tamil Nadu,Tiruchirappalli,2013,8,74.9,67.7,7.2,10.5,12,0
+886,Bihar,Muzaffarpur,2014,10,17.8,14.5,3.3,21.1,2,0
+887,Tamil Nadu,Tiruchirappalli,2010,9,53.9,57.7,-3.9,-6.6,8,0
+888,Telangana,Khammam,2011,11,0.0,21.2,-21.2,-95.5,0,0
+889,Gujarat,Ahmedabad,2015,10,27.9,23.2,4.7,19.5,4,0
+890,Haryana,Hisar,2016,11,7.7,18.7,-11.0,-55.7,1,0
+891,Uttar Pradesh,Kanpur,2023,12,29.5,28.0,1.5,5.1,4,0
+892,Uttar Pradesh,Kanpur,2023,1,0.0,8.6,-8.6,-89.6,0,0
+893,Punjab,Patiala,2020,1,4.7,11.2,-6.6,-53.8,0,0
+894,Gujarat,Vadodara,2016,12,50.2,7.0,43.2,542.8,8,0
+895,Rajasthan,Jaipur,2021,5,0.0,5.0,-5.0,-83.2,0,0
+896,Rajasthan,Udaipur,2015,11,31.3,14.0,17.3,114.9,5,0
+897,Telangana,Nizamabad,2011,4,16.7,4.2,12.5,240.1,2,0
+898,Andhra Pradesh,Vijayawada,2013,5,13.4,3.8,9.6,198.0,2,0
+899,Haryana,Karnal,2020,12,11.3,5.1,6.2,101.8,1,0
+900,Punjab,Bathinda,2022,11,40.0,17.4,22.6,123.1,6,0
+901,Maharashtra,Pune,2018,11,15.2,8.0,7.2,80.2,2,0
+902,Madhya Pradesh,Jabalpur,2020,4,0.0,2.2,-2.2,-69.1,0,0
+903,Andhra Pradesh,Vijayawada,2024,7,67.1,80.0,-12.9,-16.0,11,0
+904,Andhra Pradesh,Nellore,2021,5,23.3,26.7,-3.4,-12.4,3,0
+905,Rajasthan,Udaipur,2015,2,14.3,7.2,7.1,86.3,2,0
+906,Punjab,Jalandhar,2022,5,0.0,12.5,-12.5,-92.6,0,0
+907,Tamil Nadu,Salem,2016,8,74.9,64.6,10.3,15.6,12,0
+908,Telangana,Karimnagar,2022,10,0.9,12.6,-11.7,-85.7,0,0
+909,Telangana,Hyderabad,2014,4,23.3,20.1,3.2,15.2,3,0
+910,Punjab,Bathinda,2020,3,24.6,26.5,-1.9,-7.0,4,0
+911,Rajasthan,Udaipur,2010,10,38.5,22.6,15.9,67.5,6,0
+912,Uttar Pradesh,Varanasi,2021,9,67.7,52.5,15.1,28.3,11,0
+913,Haryana,Gurugram,2018,6,55.0,45.1,9.9,21.4,9,0
+914,Punjab,Jalandhar,2015,3,22.9,7.2,15.7,190.2,3,0
+915,Telangana,Nizamabad,2011,4,23.0,17.2,5.8,31.7,3,0
+916,Karnataka,Kalaburagi,2014,1,0.0,11.4,-11.4,-91.9,0,0
+917,Uttar Pradesh,Allahabad,2018,5,22.6,18.4,4.2,21.9,3,0
+918,Rajasthan,Bikaner,2024,8,59.9,78.5,-18.6,-23.4,9,0
+919,Gujarat,Ahmedabad,2023,5,8.4,9.5,-1.1,-10.1,1,0
+920,Haryana,Gurugram,2023,1,13.6,2.6,11.0,305.2,2,0
+921,Punjab,Amritsar,2020,9,55.8,78.3,-22.5,-28.4,9,0
+922,Haryana,Hisar,2022,12,37.4,22.9,14.5,60.9,6,0
+923,Uttar Pradesh,Kanpur,2020,1,4.5,26.3,-21.8,-80.0,0,0
+924,Uttar Pradesh,Varanasi,2022,9,74.6,63.2,11.5,17.8,12,0
+925,Bihar,Patna,2020,1,1.8,5.9,-4.1,-59.1,0,0
+926,Bihar,Gaya,2015,7,62.5,72.8,-10.3,-13.9,10,0
+927,Karnataka,Bengaluru,2022,1,11.6,17.7,-6.0,-32.4,1,0
+928,Maharashtra,Pune,2017,9,114.5,98.6,15.9,16.0,19,0
+929,Gujarat,Surat,2020,12,7.0,27.3,-20.4,-71.9,1,0
+930,Madhya Pradesh,Bhopal,2024,6,112.2,115.5,-3.4,-2.9,18,0
+931,Punjab,Jalandhar,2023,1,32.2,28.7,3.6,12.0,5,0
+932,Tamil Nadu,Tiruchirappalli,2010,3,19.9,25.7,-5.8,-21.9,3,0
+933,Tamil Nadu,Tiruchirappalli,2017,3,37.4,21.0,16.4,74.4,6,0
+934,Maharashtra,Nashik,2024,12,0.0,17.1,-17.1,-94.5,0,0
+935,Telangana,Warangal,2017,5,5.1,8.5,-3.4,-35.4,0,0
+936,Madhya Pradesh,Ujjain,2011,3,29.1,34.0,-4.8,-13.8,4,0
+937,Tamil Nadu,Chennai,2013,10,17.3,12.5,4.8,35.3,2,0
+938,Bihar,Patna,2019,10,10.2,13.1,-3.0,-21.1,1,0
+939,Andhra Pradesh,Nellore,2011,6,139.9,134.6,5.3,3.9,23,0
+940,Haryana,Gurugram,2018,8,106.9,121.5,-14.6,-11.9,17,0
+941,Punjab,Patiala,2018,8,64.4,46.8,17.6,36.7,10,0
+942,Andhra Pradesh,Nellore,2019,7,119.3,125.4,-6.2,-4.9,19,0
+943,Tamil Nadu,Salem,2015,2,0.0,23.9,-23.9,-96.0,0,0
+944,Andhra Pradesh,Nellore,2024,12,0.0,0.3,-0.3,-21.5,0,0
+945,Bihar,Bhagalpur,2016,1,33.4,13.9,19.4,129.9,5,0
+946,Uttar Pradesh,Kanpur,2011,1,19.8,1.3,18.5,793.5,3,0
+947,Punjab,Bathinda,2023,9,85.6,105.3,-19.7,-18.5,14,0
+948,Uttar Pradesh,Varanasi,2023,10,0.0,7.0,-7.0,-87.5,0,0
+949,Punjab,Amritsar,2016,11,43.3,28.5,14.9,50.4,7,0
+950,Maharashtra,Solapur,2019,1,30.5,21.7,8.8,38.9,5,0
+951,Gujarat,Rajkot,2011,12,24.8,13.9,10.9,73.4,4,0
+952,Tamil Nadu,Chennai,2015,1,17.3,20.7,-3.4,-15.6,2,0
+953,Uttar Pradesh,Allahabad,2016,9,64.6,73.2,-8.5,-11.5,10,0
+954,Karnataka,Kalaburagi,2021,12,0.0,11.0,-11.0,-91.7,0,0
+955,Madhya Pradesh,Gwalior,2013,7,77.9,82.9,-5.0,-6.0,12,0
+956,Karnataka,Belagavi,2022,1,0.0,3.3,-3.3,-76.6,0,0
+957,Maharashtra,Nagpur,2024,4,0.0,1.8,-1.8,-64.5,0,0
+958,Haryana,Hisar,2024,4,0.0,3.7,-3.7,-78.8,0,0
+959,Gujarat,Vadodara,2012,5,0.0,1.1,-1.1,-53.2,0,0
+960,Haryana,Hisar,2011,3,15.6,6.8,8.8,112.2,2,0
+961,Rajasthan,Ajmer,2018,1,5.9,30.0,-24.1,-77.7,0,0
+962,Haryana,Hisar,2010,10,25.0,14.5,10.5,67.7,4,0
+963,Madhya Pradesh,Indore,2020,4,33.2,16.0,17.1,100.6,5,0
+964,Gujarat,Surat,2010,5,31.8,21.6,10.2,44.9,5,0
+965,Bihar,Gaya,2018,2,29.6,29.3,0.3,1.1,4,0
+966,Gujarat,Rajkot,2016,9,70.1,57.3,12.9,22.1,11,0
+967,Gujarat,Ahmedabad,2012,4,8.9,31.5,-22.6,-69.5,1,0
+968,Punjab,Patiala,2015,4,18.5,0.5,18.0,1224.7,3,0
+969,Bihar,Darbhanga,2014,11,0.0,12.6,-12.6,-92.6,0,0
+970,Punjab,Jalandhar,2011,12,73.7,26.9,46.8,167.8,12,0
+971,Punjab,Jalandhar,2010,7,58.5,64.2,-5.7,-8.8,9,0
+972,Rajasthan,Ajmer,2016,8,61.6,62.8,-1.2,-1.9,10,0
+973,Bihar,Gaya,2021,1,12.2,19.4,-7.2,-35.1,2,0
+974,Punjab,Bathinda,2023,12,0.0,7.1,-7.1,-87.7,0,0
+975,Madhya Pradesh,Indore,2015,8,63.6,65.7,-2.1,-3.2,10,0
+976,Tamil Nadu,Madurai,2013,3,18.4,21.3,-2.9,-13.0,3,0
+977,Telangana,Hyderabad,2018,1,14.2,13.4,0.8,5.8,2,0
+978,Tamil Nadu,Madurai,2019,8,48.8,58.8,-10.0,-16.7,8,0
+979,Tamil Nadu,Chennai,2018,3,0.0,9.9,-9.9,-90.8,0,0
+980,Telangana,Warangal,2016,2,0.0,10.3,-10.3,-91.2,0,0
+981,Karnataka,Hubli,2018,2,21.8,7.4,14.5,173.2,3,0
+982,Rajasthan,Ajmer,2022,11,13.8,3.1,10.6,256.0,2,0
+983,Uttar Pradesh,Varanasi,2019,12,11.3,23.5,-12.2,-49.9,1,0
+984,Rajasthan,Bikaner,2018,2,18.1,27.5,-9.4,-32.9,3,0
+985,Gujarat,Surat,2012,5,22.9,20.3,2.7,12.6,3,0
+986,Rajasthan,Bikaner,2014,11,34.1,31.1,2.9,9.1,5,0
+987,Tamil Nadu,Madurai,2020,8,87.7,82.5,5.2,6.2,14,0
+988,Bihar,Darbhanga,2014,1,2.8,16.0,-13.2,-77.7,0,0
+989,Rajasthan,Jodhpur,2022,12,20.3,19.6,0.8,3.7,3,0
+990,Punjab,Ludhiana,2013,5,17.9,15.4,2.5,15.3,2,0
+991,Bihar,Muzaffarpur,2023,1,8.0,14.7,-6.7,-42.6,1,0
+992,Telangana,Hyderabad,2019,8,148.0,184.8,-36.8,-19.8,24,0
+993,Maharashtra,Solapur,2019,4,0.8,15.2,-14.5,-89.0,0,0
+994,Bihar,Gaya,2010,1,9.9,15.0,-5.1,-32.1,1,0
+995,Telangana,Khammam,2011,10,32.6,19.4,13.2,64.7,5,0
+996,Telangana,Khammam,2019,6,68.9,82.6,-13.7,-16.4,11,0
+997,Telangana,Karimnagar,2020,11,20.5,21.3,-0.8,-3.6,3,0
+998,Bihar,Patna,2018,1,9.4,4.7,4.7,83.5,1,0
+999,Maharashtra,Solapur,2023,2,26.3,23.1,3.1,13.0,4,0
+1000,Madhya Pradesh,Bhopal,2024,2,27.2,11.8,15.5,121.3,4,0
+1001,Maharashtra,Solapur,2016,1,23.6,19.8,3.8,18.1,3,0
+1002,Maharashtra,Aurangabad,2018,5,0.0,9.5,-9.5,-90.4,0,0
+1003,Andhra Pradesh,Guntur,2011,12,0.0,0.6,-0.6,-37.2,0,0
+1004,Gujarat,Surat,2011,1,30.9,10.5,20.4,178.0,5,0
+1005,Bihar,Bhagalpur,2014,11,21.5,9.6,11.8,111.4,3,0
+1006,Tamil Nadu,Coimbatore,2018,2,0.0,7.6,-7.6,-88.3,0,0
+1007,Gujarat,Bhavnagar,2024,7,78.6,94.6,-15.9,-16.7,13,0
+1008,Gujarat,Ahmedabad,2017,8,53.5,71.7,-18.2,-25.0,8,0
+1009,Haryana,Ambala,2022,5,4.5,5.6,-1.1,-17.2,0,0
+1010,Uttar Pradesh,Kanpur,2024,1,22.6,25.7,-3.2,-11.8,3,0
+1011,Maharashtra,Pune,2016,1,42.4,26.0,16.4,61.0,7,0
+1012,Maharashtra,Pune,2014,6,125.2,150.5,-25.3,-16.7,20,0
+1013,Karnataka,Belagavi,2022,2,26.9,22.4,4.5,19.3,4,0
+1014,Haryana,Hisar,2018,2,0.0,0.6,-0.6,-39.4,0,0
+1015,Madhya Pradesh,Jabalpur,2011,7,85.8,75.1,10.7,14.0,14,0
+1016,Punjab,Bathinda,2023,9,74.1,87.3,-13.1,-14.9,12,0
+1017,Gujarat,Vadodara,2022,6,41.7,59.9,-18.2,-29.9,6,0
+1018,Tamil Nadu,Coimbatore,2020,6,51.0,54.6,-3.6,-6.5,8,0
+1019,Rajasthan,Ajmer,2020,11,4.0,11.7,-7.7,-60.7,0,0
+1020,Maharashtra,Nagpur,2017,8,126.9,137.7,-10.8,-7.8,21,0
+1021,Tamil Nadu,Coimbatore,2014,1,21.1,21.9,-0.8,-3.5,3,0
+1022,Gujarat,Rajkot,2019,11,2.6,8.4,-5.8,-61.6,0,0
+1023,Bihar,Muzaffarpur,2010,1,9.3,6.9,2.3,29.1,1,0
+1024,Tamil Nadu,Chennai,2018,12,3.9,7.2,-3.2,-39.6,0,0
+1025,Punjab,Ludhiana,2018,9,63.6,60.8,2.8,4.5,10,0
+1026,Haryana,Gurugram,2013,2,12.5,5.5,7.0,107.5,2,0
+1027,Punjab,Patiala,2021,9,85.9,93.4,-7.5,-8.0,14,0
+1028,Gujarat,Vadodara,2011,6,82.9,64.1,18.9,29.0,13,0
+1029,Telangana,Karimnagar,2015,9,101.1,107.6,-6.5,-6.0,16,0
+1030,Bihar,Patna,2024,2,12.4,14.2,-1.8,-11.8,2,0
+1031,Telangana,Khammam,2022,12,2.4,11.0,-8.6,-71.6,0,0
+1032,Punjab,Amritsar,2014,11,13.8,3.9,9.9,200.7,2,0
+1033,Gujarat,Rajkot,2014,2,19.4,8.4,11.0,117.0,3,0
+1034,Telangana,Karimnagar,2014,4,15.6,25.6,-10.1,-37.9,2,0
+1035,Maharashtra,Pune,2022,1,13.6,14.7,-1.1,-7.2,2,0
+1036,Andhra Pradesh,Kurnool,2021,4,21.0,33.0,-12.0,-35.3,3,0
+1037,Karnataka,Belagavi,2016,10,14.8,11.1,3.7,30.5,2,0
+1038,Haryana,Faridabad,2024,11,15.1,10.9,4.2,34.9,2,0
+1039,Bihar,Gaya,2020,2,0.0,4.3,-4.3,-81.2,0,0
+1040,Haryana,Hisar,2015,9,93.2,68.7,24.5,35.2,15,0
+1041,Madhya Pradesh,Ujjain,2023,2,9.1,18.2,-9.1,-47.6,1,0
+1042,Rajasthan,Jodhpur,2011,5,22.5,30.2,-7.6,-24.5,3,0
+1043,Gujarat,Rajkot,2024,8,107.9,110.6,-2.7,-2.4,17,0
+1044,Haryana,Gurugram,2020,7,77.7,72.5,5.2,7.1,12,0
+1045,Punjab,Patiala,2016,8,68.3,62.0,6.3,10.0,11,0
+1046,Tamil Nadu,Coimbatore,2024,4,27.0,25.7,1.3,5.0,4,0
+1047,Telangana,Karimnagar,2015,6,86.3,76.7,9.6,12.4,14,0
+1048,Rajasthan,Ajmer,2023,4,5.7,20.6,-14.8,-68.9,0,0
+1049,Andhra Pradesh,Vijayawada,2015,6,136.4,124.7,11.8,9.4,22,0
+1050,Haryana,Gurugram,2024,12,0.0,11.6,-11.6,-92.1,0,0
+1051,Bihar,Gaya,2013,4,0.0,7.6,-7.6,-88.4,0,0
+1052,Andhra Pradesh,Nellore,2021,2,0.0,7.9,-7.9,-88.7,0,0
+1053,Rajasthan,Bikaner,2011,8,54.5,60.1,-5.5,-9.1,9,0
+1054,Bihar,Bhagalpur,2012,1,30.6,10.2,20.4,181.9,5,0
+1055,Bihar,Bhagalpur,2011,4,11.2,16.8,-5.6,-31.5,1,0
+1056,Telangana,Hyderabad,2014,2,0.0,10.2,-10.2,-91.0,0,0
+1057,Uttar Pradesh,Kanpur,2022,1,20.2,18.8,1.4,7.2,3,0
+1058,Karnataka,Belagavi,2018,1,1.3,11.1,-9.8,-80.8,0,0
+1059,Tamil Nadu,Tiruchirappalli,2019,11,0.0,23.0,-23.0,-95.8,0,0
+1060,Uttar Pradesh,Lucknow,2020,10,0.0,17.6,-17.6,-94.6,0,0
+1061,Haryana,Ambala,2023,1,20.1,22.0,-2.0,-8.6,3,0
+1062,Uttar Pradesh,Varanasi,2022,6,90.9,84.1,6.8,7.9,15,0
+1063,Maharashtra,Nashik,2023,11,16.4,12.8,3.6,25.8,2,0
+1064,Uttar Pradesh,Lucknow,2016,11,24.4,24.1,0.3,1.2,4,0
+1065,Punjab,Bathinda,2021,9,54.5,64.6,-10.1,-15.4,9,0
+1066,Karnataka,Hubli,2021,5,0.0,1.6,-1.6,-61.8,0,0
+1067,Maharashtra,Nashik,2014,1,7.7,28.2,-20.5,-70.3,1,0
+1068,Maharashtra,Nagpur,2019,11,1.4,8.2,-6.8,-73.5,0,0
+1069,Punjab,Bathinda,2014,1,57.7,24.0,33.7,135.2,9,0
+1070,Andhra Pradesh,Vijayawada,2011,1,2.8,13.3,-10.6,-73.8,0,0
+1071,Madhya Pradesh,Ujjain,2022,2,9.5,5.6,3.9,59.4,1,0
+1072,Gujarat,Surat,2018,1,10.7,13.5,-2.8,-19.1,1,0
+1073,Rajasthan,Jodhpur,2020,3,18.9,20.0,-1.1,-5.1,3,0
+1074,Tamil Nadu,Salem,2022,4,26.1,26.0,0.1,0.4,4,0
+1075,Bihar,Darbhanga,2013,10,17.6,13.8,3.8,25.5,2,0
+1076,Andhra Pradesh,Guntur,2010,12,27.1,17.1,10.0,55.4,4,0
+1077,Punjab,Ludhiana,2014,2,39.3,18.6,20.7,105.9,6,0
+1078,Haryana,Hisar,2024,7,97.8,93.4,4.4,4.7,16,0
+1079,Bihar,Gaya,2017,3,23.9,13.6,10.4,71.3,3,0
+1080,Gujarat,Vadodara,2021,6,126.9,118.3,8.5,7.1,21,0
+1081,Haryana,Ambala,2023,5,7.4,20.4,-13.0,-60.8,1,0
+1082,Uttar Pradesh,Kanpur,2023,8,73.4,66.1,7.3,10.9,12,0
+1083,Maharashtra,Solapur,2013,4,0.0,7.5,-7.5,-88.2,0,0
+1084,Punjab,Amritsar,2013,9,69.0,78.9,-10.0,-12.5,11,0
+1085,Haryana,Karnal,2023,8,121.5,110.4,11.1,10.0,20,0
+1086,Haryana,Karnal,2021,6,68.1,68.1,0.1,0.1,11,0
+1087,Madhya Pradesh,Gwalior,2019,6,57.9,63.9,-5.9,-9.1,9,0
+1088,Haryana,Ambala,2018,4,11.6,12.5,-0.9,-6.5,1,0
+1089,Maharashtra,Nagpur,2018,1,3.0,4.4,-1.4,-25.3,0,0
+1090,Haryana,Karnal,2013,7,45.5,83.2,-37.6,-44.7,7,0
+1091,Andhra Pradesh,Visakhapatnam,2022,4,0.0,1.0,-1.0,-51.2,0,0
+1092,Gujarat,Surat,2022,9,126.0,116.7,9.3,7.9,20,0
+1093,Tamil Nadu,Coimbatore,2018,9,103.1,112.2,-9.1,-8.1,17,0
+1094,Andhra Pradesh,Nellore,2021,12,27.8,6.3,21.5,294.5,4,0
+1095,Maharashtra,Nagpur,2015,10,5.1,2.6,2.4,66.7,0,0
+1096,Bihar,Bhagalpur,2016,11,18.7,19.2,-0.5,-2.6,3,0
+1097,Andhra Pradesh,Nellore,2021,12,11.9,16.0,-4.1,-24.0,1,0
+1098,Gujarat,Vadodara,2019,9,31.0,46.1,-15.1,-32.0,5,0
+1099,Madhya Pradesh,Jabalpur,2015,5,27.7,11.9,15.8,122.9,4,0
+1100,Rajasthan,Jaipur,2023,7,73.5,61.2,12.3,19.7,12,0
+1101,Gujarat,Bhavnagar,2011,1,23.0,15.5,7.5,45.3,3,0
+1102,Bihar,Muzaffarpur,2024,12,0.0,4.7,-4.7,-82.4,0,0
+1103,Haryana,Hisar,2010,6,55.5,67.1,-11.5,-17.0,9,0
+1104,Bihar,Bhagalpur,2024,5,27.2,12.8,14.4,104.4,4,0
+1105,Gujarat,Rajkot,2017,12,0.0,13.9,-13.9,-93.3,0,0
+1106,Madhya Pradesh,Jabalpur,2021,11,3.7,1.6,2.1,78.5,0,0
+1107,Gujarat,Ahmedabad,2019,6,73.2,59.0,14.2,23.7,12,0
+1108,Haryana,Gurugram,2017,3,0.0,15.8,-15.8,-94.1,0,0
+1109,Karnataka,Belagavi,2018,5,4.0,19.4,-15.5,-75.6,0,0
+1110,Uttar Pradesh,Lucknow,2020,1,33.7,15.9,17.8,105.9,5,0
+1111,Punjab,Patiala,2020,5,34.1,19.7,14.4,69.4,5,0
+1112,Gujarat,Surat,2016,12,45.1,20.1,25.0,118.4,7,0
+1113,Andhra Pradesh,Nellore,2017,8,115.7,93.8,21.9,23.0,19,0
+1114,Haryana,Hisar,2019,2,3.3,0.1,3.2,279.0,0,0
+1115,Karnataka,Belagavi,2012,9,90.1,75.0,15.0,19.8,15,0
+1116,Andhra Pradesh,Guntur,2023,4,29.4,8.1,21.2,232.7,4,0
+1117,Telangana,Hyderabad,2021,7,65.6,85.3,-19.7,-22.9,10,0
+1118,Maharashtra,Nashik,2018,7,112.3,97.7,14.6,14.8,18,0
+1119,Bihar,Gaya,2010,5,11.5,8.7,2.8,29.1,1,0
+1120,Andhra Pradesh,Visakhapatnam,2015,7,142.6,107.7,34.9,32.1,23,0
+1121,Rajasthan,Udaipur,2018,1,12.6,23.8,-11.1,-45.0,2,0
+1122,Tamil Nadu,Tiruchirappalli,2010,1,10.8,23.3,-12.6,-51.6,1,0
+1123,Gujarat,Surat,2019,5,16.9,2.5,14.4,416.8,2,0
+1124,Gujarat,Bhavnagar,2019,8,114.9,98.0,16.9,17.0,19,0
+1125,Maharashtra,Nagpur,2014,12,0.0,12.6,-12.6,-92.6,0,0
+1126,Uttar Pradesh,Agra,2013,5,29.8,19.8,10.0,48.2,4,0
+1127,Tamil Nadu,Chennai,2023,10,27.9,2.9,24.9,634.1,4,0
+1128,Madhya Pradesh,Indore,2019,8,85.6,91.0,-5.5,-5.9,14,0
+1129,Telangana,Warangal,2019,2,25.9,15.9,10.0,59.1,4,0
+1130,Karnataka,Mysuru,2023,2,14.7,11.7,3.0,23.8,2,0
+1131,Maharashtra,Solapur,2016,12,0.0,2.1,-2.1,-68.2,0,0
+1132,Haryana,Karnal,2011,12,20.5,12.1,8.4,64.1,3,0
+1133,Tamil Nadu,Madurai,2024,3,0.0,7.7,-7.7,-88.5,0,0
+1134,Telangana,Karimnagar,2014,3,42.7,28.1,14.6,50.4,7,0
+1135,Karnataka,Mysuru,2019,6,87.9,70.4,17.5,24.5,14,0
+1136,Bihar,Muzaffarpur,2010,11,2.1,7.4,-5.3,-63.4,0,0
+1137,Maharashtra,Nashik,2021,10,13.8,4.9,8.9,151.2,2,0
+1138,Andhra Pradesh,Nellore,2019,6,100.9,75.2,25.7,33.7,16,0
+1139,Karnataka,Bengaluru,2018,10,31.0,23.0,8.0,33.3,5,0
+1140,Telangana,Nizamabad,2018,8,111.9,138.5,-26.5,-19.0,18,0
+1141,Rajasthan,Udaipur,2019,10,11.4,6.4,5.0,67.9,1,0
+1142,Karnataka,Mysuru,2016,11,22.0,20.3,1.7,8.0,3,0
+1143,Uttar Pradesh,Varanasi,2021,11,6.4,22.9,-16.5,-69.1,1,0
+1144,Tamil Nadu,Chennai,2012,8,99.8,102.7,-2.9,-2.8,16,0
+1145,Tamil Nadu,Tiruchirappalli,2014,8,39.0,52.3,-13.3,-24.9,6,0
+1146,Telangana,Khammam,2022,1,32.7,27.5,5.2,18.2,5,0
+1147,Karnataka,Bengaluru,2021,10,0.0,11.3,-11.3,-91.8,0,0
+1148,Tamil Nadu,Madurai,2018,1,8.6,7.5,1.1,12.7,1,0
+1149,Gujarat,Rajkot,2012,10,20.0,14.2,5.8,38.1,3,0
+1150,Uttar Pradesh,Kanpur,2014,7,128.3,99.1,29.1,29.1,21,0
+1151,Maharashtra,Nashik,2021,7,56.0,69.9,-13.9,-19.6,9,0
+1152,Karnataka,Hubli,2015,6,51.4,59.8,-8.4,-13.8,8,0
+1153,Telangana,Nizamabad,2015,3,0.0,13.9,-13.9,-93.3,0,0
+1154,Haryana,Gurugram,2010,11,10.4,16.0,-5.7,-33.2,1,0
+1155,Karnataka,Kalaburagi,2020,2,0.0,17.7,-17.7,-94.6,0,0
+1156,Bihar,Muzaffarpur,2013,4,0.0,3.7,-3.7,-78.6,0,0
+1157,Bihar,Darbhanga,2017,9,71.2,102.1,-30.9,-29.9,11,0
+1158,Andhra Pradesh,Guntur,2020,5,0.0,27.9,-27.9,-96.5,0,0
+1159,Rajasthan,Bikaner,2015,2,28.1,25.2,3.0,11.3,4,0
+1160,Punjab,Amritsar,2017,9,101.3,75.4,25.9,33.9,16,0
+1161,Karnataka,Hubli,2019,9,56.3,50.5,5.8,11.2,9,0
+1162,Gujarat,Bhavnagar,2011,4,7.7,28.8,-21.2,-71.0,1,0
+1163,Karnataka,Belagavi,2021,4,0.0,3.5,-3.5,-77.6,0,0
+1164,Andhra Pradesh,Guntur,2011,3,38.6,26.3,12.3,45.1,6,0
+1165,Madhya Pradesh,Bhopal,2024,11,2.1,13.1,-11.1,-78.2,0,0
+1166,Tamil Nadu,Coimbatore,2015,6,84.0,101.6,-17.6,-17.2,13,0
+1167,Uttar Pradesh,Varanasi,2010,1,37.1,25.8,11.3,42.4,6,0
+1168,Haryana,Hisar,2016,5,0.0,7.4,-7.4,-88.1,0,0
+1169,Punjab,Amritsar,2020,12,0.0,5.1,-5.1,-83.6,0,0
+1170,Madhya Pradesh,Gwalior,2020,5,18.8,10.6,8.3,71.4,3,0
+1171,Madhya Pradesh,Indore,2010,2,3.8,11.4,-7.6,-61.5,0,0
+1172,Maharashtra,Pune,2020,2,0.0,9.5,-9.5,-90.5,0,0
+1173,Telangana,Warangal,2015,10,24.9,21.1,3.8,17.3,4,0
+1174,Tamil Nadu,Madurai,2019,4,13.9,24.8,-10.9,-42.3,2,0
+1175,Madhya Pradesh,Bhopal,2018,5,15.2,0.1,15.1,1351.0,2,0
+1176,Maharashtra,Solapur,2017,6,116.4,128.4,-12.0,-9.3,19,0
+1177,Haryana,Ambala,2022,2,2.6,15.9,-13.2,-78.4,0,0
+1178,Bihar,Bhagalpur,2024,11,32.7,23.9,8.9,35.7,5,0
+1179,Rajasthan,Jodhpur,2016,11,2.3,22.8,-20.5,-86.3,0,0
+1180,Madhya Pradesh,Gwalior,2010,8,102.9,73.7,29.3,39.2,17,0
+1181,Tamil Nadu,Chennai,2015,12,26.1,15.0,11.0,68.9,4,0
+1182,Telangana,Karimnagar,2014,4,2.9,7.1,-4.1,-51.2,0,0
+1183,Tamil Nadu,Coimbatore,2010,2,0.0,7.7,-7.7,-88.4,0,0
+1184,Punjab,Amritsar,2010,5,31.9,24.8,7.1,27.5,5,0
+1185,Gujarat,Ahmedabad,2010,4,27.6,14.6,13.0,83.1,4,0
+1186,Telangana,Nizamabad,2021,12,26.3,6.7,19.6,254.6,4,0
+1187,Gujarat,Bhavnagar,2012,9,59.8,50.5,9.3,18.1,9,0
+1188,Uttar Pradesh,Kanpur,2018,11,7.2,9.3,-2.1,-20.7,1,0
+1189,Punjab,Jalandhar,2013,8,90.1,69.1,21.0,30.0,15,0
+1190,Madhya Pradesh,Indore,2019,9,23.9,45.3,-21.5,-46.3,3,0
+1191,Telangana,Khammam,2012,10,0.0,9.4,-9.4,-90.4,0,0
+1192,Telangana,Nizamabad,2017,11,15.8,23.2,-7.4,-30.6,2,0
+1193,Rajasthan,Ajmer,2021,5,5.8,21.5,-15.7,-70.0,0,0
+1194,Rajasthan,Bikaner,2022,2,5.2,10.0,-4.8,-43.4,0,0
+1195,Haryana,Faridabad,2013,6,90.0,84.5,5.6,6.5,15,0
+1196,Rajasthan,Jaipur,2020,8,81.4,88.8,-7.4,-8.3,13,0
+1197,Andhra Pradesh,Vijayawada,2015,11,12.0,9.8,2.2,20.5,2,0
+1198,Tamil Nadu,Coimbatore,2020,5,0.0,15.1,-15.1,-93.8,0,0
+1199,Uttar Pradesh,Allahabad,2018,6,97.9,82.5,15.4,18.5,16,0
+1200,Rajasthan,Bikaner,2010,5,10.7,26.5,-15.9,-57.7,1,0

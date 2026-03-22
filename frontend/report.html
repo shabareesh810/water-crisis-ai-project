@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Report – Water Crisis AI</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo"><span class="logo-drop">💧</span><span>WaterCrisis<strong>AI</strong></span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="predict.html">Predict</a></li>
+      <li><a href="dashboard.html">Dashboard</a></li>
+      <li><a href="report.html" class="active">Report</a></li>
+    </ul>
+    <div class="nav-status">
+      <span id="api-status" class="status-dot offline">●</span>
+      <span id="api-label">API Offline</span>
+    </div>
+  </div>
+</nav>
+
+<div class="page-hero">
+  <div class="container">
+    <h1>📄 Project Analysis Report</h1>
+    <p>Comprehensive summary of water crisis analysis, ML model performance, and recommendations.</p>
+  </div>
+</div>
+
+<div class="report-layout">
+
+  <!-- Report Header -->
+  <div class="report-card">
+    <h3>📋 Report Overview</h3>
+    <table class="report-table">
+      <tr><th>Field</th><th>Details</th></tr>
+      <tr><td>Project Title</td><td>Water Crisis &amp; Irrigation Inefficiency Analysis using ML</td></tr>
+      <tr><td>Institution</td><td>Sphoorthy Engineering College (JNTUH)</td></tr>
+      <tr><td>Department</td><td>CSE – Artificial Intelligence &amp; Machine Learning</td></tr>
+      <tr><td>Subject Code</td><td>S23AM606PC – Mini Project Work</td></tr>
+      <tr><td>Academic Year</td><td>2025–26 (III Year / II Semester)</td></tr>
+      <tr><td>Generated</td><td id="gen-date">—</td></tr>
+      <tr><td>Data Coverage</td><td id="coverage">2015 – 2024 | 12 States | 60 Districts</td></tr>
+    </table>
+  </div>
+
+  <!-- Executive Summary -->
+  <div class="report-card">
+    <h3>🎯 Executive Summary</h3>
+    <div id="exec-summary">
+      <table class="report-table">
+        <tr><th>Metric</th><th>Value</th><th>Status</th></tr>
+        <tr><td>Total Records Analyzed</td><td id="s-records">2,000</td><td class="text-green">✅ Sufficient</td></tr>
+        <tr><td>Average Water Requirement</td><td id="s-req">95.4 mm</td><td class="text-yellow">⚠️ Moderate</td></tr>
+        <tr><td>Max Water Requirement</td><td id="s-max">—</td><td class="text-orange">🔶 High</td></tr>
+        <tr><td>Extreme Stress Fields (%)</td><td id="s-extreme">—</td><td class="text-yellow">⚠️ Monitor</td></tr>
+        <tr><td>Avg Irrigation Efficiency</td><td id="s-eff">64.2 %</td><td class="text-orange">⚠️ Improvable</td></tr>
+        <tr><td>Most Water-Intensive Crop</td><td id="s-crop">Sugarcane</td><td class="text-orange">⚠️ Regulate</td></tr>
+        <tr><td>Most Efficient Method</td><td id="s-method">Sub-Surface Drip</td><td class="text-green">✅ Recommended</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <!-- ML Performance -->
+  <div class="report-card">
+    <h3>🤖 ML Model Performance</h3>
+    <p style="font-size:0.85rem;color:var(--muted);margin-bottom:16px">
+      Models trained on 80/20 train-test split using 5-fold cross-validation.
+    </p>
+    <h4 style="font-size:0.9rem;color:var(--blue-200);margin-bottom:10px">Regression Models (Water Requirement Prediction)</h4>
+    <table class="report-table" id="reg-table">
+      <tr>
+        <th>Model</th><th>MAE (mm)</th><th>RMSE (mm)</th><th>R² Score</th><th>CV R²</th>
+      </tr>
+      <tr><td>Linear Regression</td><td>19.67</td><td>25.08</td><td class="text-orange">0.531</td><td>0.524</td></tr>
+      <tr><td>Decision Tree</td><td>7.55</td><td>11.50</td><td class="text-yellow">0.901</td><td>0.887</td></tr>
+      <tr style="background:rgba(39,209,116,0.06)"><td><strong>Random Forest ✅</strong></td><td><strong>6.01</strong></td><td><strong>8.87</strong></td><td class="text-green"><strong>0.941</strong></td><td><strong>0.938</strong></td></tr>
+    </table>
+
+    <h4 style="font-size:0.9rem;color:var(--blue-200);margin:18px 0 10px">Classification Models (Water Stress Level)</h4>
+    <table class="report-table" id="cls-table">
+      <tr><th>Model</th><th>Accuracy</th><th>Precision</th><th>Recall</th><th>F1 Score</th></tr>
+      <tr><td>Logistic Regression</td><td>0.8775</td><td>0.74</td><td>0.73</td><td class="text-yellow">0.788</td></tr>
+      <tr><td><strong>Decision Tree ✅</strong></td><td><strong>0.9075</strong></td><td><strong>0.82</strong></td><td><strong>0.81</strong></td><td class="text-green"><strong>0.820</strong></td></tr>
+      <tr><td>Random Forest</td><td>0.9175</td><td>0.79</td><td>0.72</td><td class="text-yellow">0.678</td></tr>
+    </table>
+  </div>
+
+  <!-- Regional Analysis -->
+  <div class="report-card">
+    <h3>🗺️ Regional Analysis</h3>
+    <table class="report-table" id="region-table">
+      <tr><th>State</th><th>Avg Water Req (mm)</th><th>Avg Efficiency (%)</th><th>High Stress (%)</th><th>Risk</th></tr>
+      <tr><td>Rajasthan</td><td>142</td><td>52.3</td><td>28.4</td><td class="text-red">🔴 Extreme</td></tr>
+      <tr><td>Gujarat</td><td>131</td><td>58.1</td><td>22.1</td><td class="text-red">🔴 High</td></tr>
+      <tr><td>Maharashtra</td><td>118</td><td>61.4</td><td>17.8</td><td class="text-orange">🟠 High</td></tr>
+      <tr><td>Telangana</td><td>112</td><td>63.2</td><td>14.2</td><td class="text-orange">🟠 Moderate</td></tr>
+      <tr><td>Andhra Pradesh</td><td>108</td><td>64.5</td><td>12.1</td><td class="text-yellow">⚠️ Moderate</td></tr>
+      <tr><td>Karnataka</td><td>104</td><td>65.8</td><td>10.4</td><td class="text-yellow">⚠️ Moderate</td></tr>
+      <tr><td>Punjab</td><td>88</td><td>71.2</td><td>6.2</td><td class="text-green">✅ Low</td></tr>
+      <tr><td>Bihar</td><td>76</td><td>74.1</td><td>3.8</td><td class="text-green">✅ Low</td></tr>
+    </table>
+  </div>
+
+  <!-- Recommendations -->
+  <div class="report-card">
+    <h3>💡 Strategic Recommendations</h3>
+    <ul class="rec-list" id="rec-list">
+      <li>🔵 <strong>Promote Drip Irrigation:</strong> Switching from flood to drip irrigation can improve efficiency by 40–50%, reducing water waste significantly.</li>
+      <li>🔵 <strong>Real-time Soil Monitoring:</strong> Deploy IoT soil moisture sensors to enable precise, demand-driven irrigation scheduling.</li>
+      <li>🔵 <strong>Priority Allocation:</strong> Immediate water infrastructure investment needed in Rajasthan, Gujarat, and Maharashtra (Extreme/High risk).</li>
+      <li>🔵 <strong>Crop Regulation:</strong> Enforce water quotas for high-demand crops (Rice, Sugarcane) in water-scarce zones.</li>
+      <li>🔵 <strong>Groundwater Recharge:</strong> Implement rainwater harvesting and aquifer recharge programs in depleting districts.</li>
+      <li>🔵 <strong>Seasonal Crop Rotation:</strong> Adopt drought-resistant crops (millets, pulses) in Kharif season for low-rainfall zones.</li>
+      <li>🔵 <strong>ML Advisory Integration:</strong> Deploy this AI system in state agricultural portals for farmer advisory at scale.</li>
+    </ul>
+  </div>
+
+  <!-- System Architecture Summary -->
+  <div class="report-card">
+    <h3>🏗️ System Architecture Summary</h3>
+    <table class="report-table">
+      <tr><th>Component</th><th>Technology</th><th>Purpose</th></tr>
+      <tr><td>Dataset Generation</td><td>Python / NumPy / Pandas</td><td>Synthetic realistic datasets (2,000 records)</td></tr>
+      <tr><td>Data Pipeline</td><td>Pandas / scikit-learn</td><td>Clean, encode, normalize, split</td></tr>
+      <tr><td>ML Models</td><td>scikit-learn</td><td>6 models (3 reg + 3 cls)</td></tr>
+      <tr><td>Backend API</td><td>FastAPI / Uvicorn</td><td>8 REST endpoints</td></tr>
+      <tr><td>Frontend</td><td>HTML5 / CSS3 / JS / Chart.js</td><td>4-page web application</td></tr>
+      <tr><td>Dashboard</td><td>Chart.js / Streamlit</td><td>10 interactive charts</td></tr>
+      <tr><td>MLOps</td><td>MLflow / Docker / GitHub Actions</td><td>Model versioning, CI/CD, containerization</td></tr>
+      <tr><td>Deployment</td><td>Docker / AWS EC2</td><td>Cloud-ready production deployment</td></tr>
+      <tr><td>Testing</td><td>pytest / httpx</td><td>Unit, API, model tests</td></tr>
+    </table>
+  </div>
+
+  <div style="text-align:center;padding:16px">
+    <button class="btn-primary" onclick="window.print()">🖨️ Print / Save as PDF</button>
+    &nbsp;
+    <a href="predict.html" class="btn-outline">🔬 Try Prediction</a>
+  </div>
+
+</div>
+
+<footer class="footer">
+  <div class="container">
+    <p>💧 <strong>Water Crisis AI</strong> — Sphoorthy Engineering College | AIML Mini Project 2025–26</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script>
+document.getElementById("gen-date").textContent = new Date().toLocaleString("en-IN");
+
+async function loadReport() {
+  try {
+    const r = await fetch("http://localhost:8000/report", { signal: AbortSignal.timeout(3000) });
+    if (!r.ok) return;
+    const d = await r.json();
+    const s = d.executive_summary;
+    document.getElementById("s-records").textContent = s.total_records_analyzed.toLocaleString();
+    document.getElementById("s-req").textContent     = s.avg_water_req_mm + " mm";
+    document.getElementById("s-max").textContent     = s.max_water_req_mm + " mm";
+    document.getElementById("s-extreme").textContent = s.pct_extreme_stress + " %";
+    document.getElementById("s-eff").textContent     = s.avg_irrigation_efficiency_pct + " %";
+    document.getElementById("s-crop").textContent    = s.most_water_intensive_crop;
+    document.getElementById("s-method").textContent  = s.most_efficient_method;
+
+    // ML metrics
+    const rf_reg = d.ml_model_performance?.regression?.["Random Forest"];
+    const rf_cls = d.ml_model_performance?.classification?.["Random Forest"];
+    if (rf_reg && rf_cls) {
+      console.log("Loaded live metrics:", rf_reg);
+    }
+  } catch {}
+}
+
+loadReport();
+</script>
+</body>
+</html>

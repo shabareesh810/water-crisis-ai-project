@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Predict – Water Crisis AI</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo"><span class="logo-drop">💧</span><span>WaterCrisis<strong>AI</strong></span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="predict.html" class="active">Predict</a></li>
+      <li><a href="dashboard.html">Dashboard</a></li>
+      <li><a href="report.html">Report</a></li>
+    </ul>
+    <div class="nav-status">
+      <span id="api-status" class="status-dot offline">●</span>
+      <span id="api-label">API Offline</span>
+    </div>
+  </div>
+</nav>
+
+<div class="page-hero">
+  <div class="container">
+    <h1>🔬 Irrigation Prediction</h1>
+    <p>Enter your field and weather parameters to get AI-powered irrigation recommendations.</p>
+  </div>
+</div>
+
+<div class="predict-layout">
+  <!-- ── INPUT FORM ── -->
+  <div class="form-card">
+    <h3>📋 Input Parameters</h3>
+    <form id="predict-form">
+      <div class="form-grid">
+
+        <div class="form-section-title">🌱 Crop & Field</div>
+        <div class="form-group">
+          <label>Crop Type</label>
+          <select name="crop_type">
+            <option>Rice</option><option>Wheat</option><option>Cotton</option>
+            <option>Sugarcane</option><option>Maize</option><option>Soybean</option>
+            <option>Pulses</option><option>Vegetables</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Irrigation Method</label>
+          <select name="irrigation_method">
+            <option>Flood</option><option>Drip</option><option>Sprinkler</option>
+            <option>Furrow</option><option>Sub-Surface Drip</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Soil Type</label>
+          <select name="soil_type">
+            <option>Alluvial</option><option>Clay</option><option>Sandy Loam</option>
+            <option>Black Cotton</option><option>Red Laterite</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Season</label>
+          <select name="season">
+            <option>Kharif</option><option>Rabi</option><option>Zaid</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Growth Stage (1–4)</label>
+          <input type="number" name="growth_stage" value="2" min="1" max="4">
+        </div>
+        <div class="form-group">
+          <label>Field Area (hectares)</label>
+          <input type="number" name="field_area_ha" value="5.0" step="0.1" min="0.1">
+        </div>
+
+        <div class="form-section-title">🌡️ Meteorological</div>
+        <div class="form-group">
+          <label>Max Temperature (°C)</label>
+          <input type="number" name="temp_max_c" value="35.0" step="0.1">
+        </div>
+        <div class="form-group">
+          <label>Min Temperature (°C)</label>
+          <input type="number" name="temp_min_c" value="22.0" step="0.1">
+        </div>
+        <div class="form-group">
+          <label>Mean Temperature (°C)</label>
+          <input type="number" name="temp_mean_c" value="28.5" step="0.1">
+        </div>
+        <div class="form-group">
+          <label>Humidity (%)</label>
+          <input type="number" name="humidity_pct" value="65" min="0" max="100">
+        </div>
+        <div class="form-group">
+          <label>Wind Speed (km/h)</label>
+          <input type="number" name="wind_speed_kmh" value="12" step="0.1">
+        </div>
+        <div class="form-group">
+          <label>Solar Radiation (MJ/m²/day)</label>
+          <input type="number" name="solar_radiation_mj" value="18" step="0.1">
+        </div>
+        <div class="form-group">
+          <label>Sunshine Hours</label>
+          <input type="number" name="sunshine_hours" value="8" step="0.1">
+        </div>
+        <div class="form-group">
+          <label>Rainfall (mm)</label>
+          <input type="number" name="rainfall_mm" value="5" step="0.1">
+        </div>
+
+        <div class="form-section-title">💧 Soil & Water</div>
+        <div class="form-group">
+          <label>Soil Moisture (%)</label>
+          <input type="number" name="soil_moisture_pct" value="28" step="0.1">
+        </div>
+        <div class="form-group">
+          <label>VPD (kPa)</label>
+          <input type="number" name="vpd_kpa" value="1.2" step="0.01">
+        </div>
+        <div class="form-group">
+          <label>ET₀ (mm/day)</label>
+          <input type="number" name="et0_mm_day" value="5.5" step="0.1">
+        </div>
+        <div class="form-group">
+          <label>Groundwater Level (m)</label>
+          <input type="number" name="groundwater_level_m" value="15" step="0.1">
+        </div>
+        <div class="form-group">
+          <label>Irrigation Efficiency (%)</label>
+          <input type="number" name="irrigation_efficiency_pct" value="65" min="0" max="100">
+        </div>
+        <div class="form-group">
+          <label>Month (1–12)</label>
+          <input type="number" name="month" value="6" min="1" max="12">
+        </div>
+
+        <div class="form-group full" style="margin-top:8px">
+          <button type="submit" class="btn-primary btn-full" id="predict-btn">
+            🤖 Get AI Prediction
+          </button>
+        </div>
+      </div>
+    </form>
+  </div>
+
+  <!-- ── RESULT ── -->
+  <div class="result-card">
+    <h3>📊 Prediction Results</h3>
+    <div id="result-area">
+      <div class="result-placeholder">
+        <div class="big-icon">🌊</div>
+        <p>Fill in the form and click<br><strong>Get AI Prediction</strong></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="container">
+    <p>💧 <strong>Water Crisis AI</strong> — Sphoorthy Engineering College | AIML Mini Project 2025–26</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script>
+const form = document.getElementById("predict-form");
+const resultArea = document.getElementById("result-area");
+
+form.addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const btn = document.getElementById("predict-btn");
+  btn.disabled = true;
+  btn.textContent = "⏳ Predicting…";
+  resultArea.innerHTML = `<div class="result-placeholder"><div class="spinner"></div><p>Running ML models…</p></div>`;
+
+  const fd = new FormData(form);
+  const payload = {};
+  fd.forEach((v, k) => {
+    const num = parseFloat(v);
+    payload[k] = isNaN(num) ? v : (["crop_type","soil_type","irrigation_method","season"].includes(k) ? v : num);
+  });
+  // growth_stage must be int
+  payload.growth_stage = parseInt(payload.growth_stage);
+  payload.month        = parseInt(payload.month);
+
+  try {
+    const r = await fetch("http://localhost:8000/predict", {
+      method: "POST",
+      headers: {"Content-Type":"application/json"},
+      body: JSON.stringify(payload),
+    });
+    if (!r.ok) throw new Error(await r.text());
+    const d = await r.json();
+    renderResult(d);
+  } catch (err) {
+    resultArea.innerHTML = `
+      <div class="result-placeholder">
+        <div class="big-icon">⚠️</div>
+        <p style="color:#f5b7af">API not reachable.<br>
+        <small>Start the backend: <code>python app.py</code></small></p>
+      </div>
+      <div class="alert-box danger show" style="margin-top:0">
+        <strong>Demo Mode:</strong> Below is a sample prediction for display purposes.
+      </div>`;
+    renderResult(getDemoResult(payload));
+  }
+
+  btn.disabled = false;
+  btn.textContent = "🤖 Get AI Prediction";
+});
+
+function getDemoResult(p) {
+  const wr = Math.max(0, (p.et0_mm_day * 8 - p.rainfall_mm * 0.75 + p.temp_mean_c * 1.2)).toFixed(1);
+  const s = wr > 180 ? "High" : wr > 80 ? "Moderate" : "Low";
+  const risk = { Low:{color:"green",hex:"#27d174",icon:"✅"}, Moderate:{color:"yellow",hex:"#f0c929",icon:"⚠️"}, High:{color:"orange",hex:"#f07d29",icon:"🟠"} }[s];
+  return {
+    prediction: { water_requirement_mm: parseFloat(wr), water_stress_level: s,
+      stress_probability: { Low: 0.15, Moderate: 0.55, High: 0.25, Extreme: 0.05 } },
+    risk_indicator: risk,
+    recommendation: `💧 Apply ${wr} mm irrigation. Consider drip system for better efficiency.`,
+    input_summary: { crop: p.crop_type, season: p.season, method: p.irrigation_method, area_ha: p.field_area_ha },
+  };
+}
+
+function renderResult(d) {
+  const p  = d.prediction;
+  const ri = d.risk_indicator;
+  const colors = { Low:"#27d174", Moderate:"#f0c929", High:"#f07d29", Extreme:"#e03b24" };
+
+  const probaRows = Object.entries(p.stress_probability || {}).map(([label, prob]) => {
+    const pct = Math.round(prob * 100);
+    return `<div class="proba-row">
+      <span class="proba-label">${label}</span>
+      <div class="proba-bar-wrap">
+        <div class="proba-bar" style="width:${pct}%;background:${colors[label] || '#27a6dc'}"></div>
+      </div>
+      <span class="proba-val">${pct}%</span>
+    </div>`;
+  }).join("");
+
+  resultArea.innerHTML = `
+    <div class="risk-banner ${ri.color}">
+      <span class="risk-icon">${ri.icon}</span>
+      <div>
+        <div class="risk-label">${p.water_stress_level} Stress</div>
+        <div class="risk-sub">${ri.alert ? '🚨 Immediate action required' : '✅ Manageable condition'}</div>
+      </div>
+    </div>
+
+    <div class="result-metrics">
+      <div class="res-metric">
+        <div class="val">${p.water_requirement_mm.toFixed(1)}</div>
+        <div class="lbl">Water Req (mm)</div>
+      </div>
+      <div class="res-metric">
+        <div class="val" style="color:${colors[p.water_stress_level]}">${p.water_stress_level}</div>
+        <div class="lbl">Stress Level</div>
+      </div>
+      <div class="res-metric">
+        <div class="val">${d.input_summary.crop}</div>
+        <div class="lbl">Crop</div>
+      </div>
+      <div class="res-metric">
+        <div class="val">${d.input_summary.area_ha} ha</div>
+        <div class="lbl">Field Area</div>
+      </div>
+    </div>
+
+    <div class="advice-box">
+      <strong>💡 AI Recommendation</strong>
+      ${d.recommendation}
+    </div>
+
+    <div class="proba-bars" style="margin-top:18px">
+      <div style="font-size:0.8rem;color:var(--muted);margin-bottom:8px;font-weight:600">STRESS CLASS PROBABILITIES</div>
+      ${probaRows}
+    </div>
+
+    ${ri.alert ? `<div class="alert-box danger show mt-8">
+      🚨 <strong>High Risk Alert:</strong> This field requires immediate irrigation. Contact local water authority if groundwater is critically low.
+    </div>` : ''}
+  `;
+}
+</script>
+</body>
+</html>
